@@ -1,6 +1,6 @@
 # BytePlus arkcli Skill Source
 
-Source corpus discovered under Dropbox `/skills`.
+Source corpus discovered under  `~/skills`.
 
 Owner/product manifest identifies the set as:
 
