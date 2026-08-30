@@ -98,3 +98,32 @@ mcp-credential-controller
 ```
 
 These names are candidates only. Source skills remain unchanged until an explicit distillation pass decides which patterns deserve independent implementation.
+
+## Punnaraj normalized skill repositories
+
+Normalization target: Agent Skills `SKILL.md` structure plus explicit repository-level version/provenance metadata. Canonical machine-readable inventory: `registry/punnaraj-skill-repositories.json`.
+
+| Repository / skill | Version | Version source | Status |
+|---|---:|---|---|
+| `punnaraj/brainstorming` | 0.1.0 | existing controlled baseline | normalized |
+| `punnaraj/verification-before-completion` | 0.1.0 | normalization baseline | normalized |
+| `punnaraj/using-superpowers` | 0.1.0 | normalization baseline | normalized |
+| `punnaraj/writing-plans` | 0.1.0 | normalization baseline | normalized |
+| `punnaraj/using-git-worktrees` | 0.1.0 | normalization baseline | normalized |
+| `punnaraj/test-driven-development` | 0.1.0 | normalization baseline | normalized |
+| `punnaraj/systematic-debugging` | 0.1.0 | normalization baseline | normalized |
+| `punnaraj/requesting-code-review` | 0.1.0 | normalization baseline | normalized |
+| `punnaraj/shared-understanding-gateway` | 0.1.0 | normalization baseline | normalized |
+
+### Collections / unresolved candidates
+
+| Repository | Classification | Disposition |
+|---|---|---|
+| `punnaraj/skills` | skill collection / corpus | retained as collection; not forced into one root skill |
+| `punnaraj/writing-skills` | needs review | minimal README only; reconcile before assigning canonical executable identity |
+| `punnaraj/secure-bootstrap-package` | needs review | source references missing support files; avoid publishing broken package |
+| `punnaraj/subagent-driven-development-with-evidence-gates` | needs review | repository name diverges from installed skill identity |
+| `punnaraj/raos-skills` | empty placeholder | skipped; no behavior fabricated |
+| `punnaraj/raos-skills-set` | empty placeholder | skipped; no behavior fabricated |
+
+The prompt-integration projection for executable normalized skills is stored in `registry/available-skills.xml`.
