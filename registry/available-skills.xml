@@ -1,0 +1,47 @@
+<available_skills>
+  <skill>
+    <name>brainstorming</name>
+    <description>You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.</description>
+    <location>https://github.com/punnaraj/brainstorming/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>verification-before-completion</name>
+    <description>Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always</description>
+    <location>https://github.com/punnaraj/verification-before-completion/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>using-superpowers</name>
+    <description>Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions</description>
+    <location>https://github.com/punnaraj/using-superpowers/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>writing-plans</name>
+    <description>Use when you have a spec or requirements for a multi-step task, before touching code</description>
+    <location>https://github.com/punnaraj/writing-plans/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>using-git-worktrees</name>
+    <description>Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback</description>
+    <location>https://github.com/punnaraj/using-git-worktrees/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>test-driven-development</name>
+    <description>Use when implementing any feature or bugfix, before writing implementation code</description>
+    <location>https://github.com/punnaraj/test-driven-development/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>systematic-debugging</name>
+    <description>Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes</description>
+    <location>https://github.com/punnaraj/systematic-debugging/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>requesting-code-review</name>
+    <description>Use when completing tasks, implementing major features, or before merging to verify work meets requirements</description>
+    <location>https://github.com/punnaraj/requesting-code-review/blob/main/SKILL.md</location>
+  </skill>
+  <skill>
+    <name>shared-understanding-gateway</name>
+    <description>Use to keep the owner informed during repository, connector, or multi-agent work by recording checkpoints as work happens without turning visibility into a separate authorization gate.</description>
+    <location>https://github.com/punnaraj/shared-understanding-gateway/blob/main/SKILL.md</location>
+  </skill>
+</available_skills>
