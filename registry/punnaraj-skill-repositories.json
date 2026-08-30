@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "generated_from": "GitHub live inspection on 2026-08-31",
+  "repositories": [
+    {
+      "repository": "punnaraj/brainstorming",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "brainstorming",
+      "version": "0.1.0",
+      "version_source": "existing-controlled-baseline",
+      "evidence_paths": ["README.md", "SKILL.md", "SKILL-MANIFEST.yaml", "skill-metadata.json"],
+      "notes": "Existing controlled baseline preserved; repository metadata added."
+    },
+    {
+      "repository": "punnaraj/verification-before-completion",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "verification-before-completion",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "skill-metadata.json"]
+    },
+    {
+      "repository": "punnaraj/using-superpowers",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "using-superpowers",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "skill-metadata.json", "references/codex-tools.md", "references/pi-tools.md", "references/antigravity-tools.md", "references/hermes-tools.md"]
+    },
+    {
+      "repository": "punnaraj/writing-plans",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "writing-plans",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "skill-metadata.json"]
+    },
+    {
+      "repository": "punnaraj/using-git-worktrees",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "using-git-worktrees",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "skill-metadata.json"]
+    },
+    {
+      "repository": "punnaraj/test-driven-development",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "test-driven-development",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "skill-metadata.json"]
+    },
+    {
+      "repository": "punnaraj/systematic-debugging",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "systematic-debugging",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "skill-metadata.json"]
+    },
+    {
+      "repository": "punnaraj/requesting-code-review",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "requesting-code-review",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "code-reviewer.md", "skill-metadata.json"]
+    },
+    {
+      "repository": "punnaraj/shared-understanding-gateway",
+      "classification": "single-skill",
+      "normalization_status": "normalized",
+      "skill_name": "shared-understanding-gateway",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["SKILL.md", "skill-metadata.json"],
+      "notes": "Readable source lacked Agent Skills YAML frontmatter; required frontmatter was added around preserved behavior."
+    },
+    {
+      "repository": "punnaraj/skills",
+      "classification": "skill-collection",
+      "normalization_status": "already-compliant",
+      "version": "0.1.0",
+      "version_source": "normalization-baseline",
+      "evidence_paths": ["README.md", "CATALOG.md", "repository-metadata.json", "registry/", "sources/"],
+      "notes": "Reference-first corpus and normalization control plane; intentionally not converted to a single root SKILL.md."
+    },
+    {
+      "repository": "punnaraj/writing-skills",
+      "classification": "needs-review",
+      "normalization_status": "needs-review",
+      "evidence_paths": ["README.md"],
+      "notes": "Repository currently exposes only a minimal README and no SKILL.md; exact-name installed skill exists, but the repository itself does not yet carry enough provenance to claim it as the same controlled artifact without reconciliation."
+    },
+    {
+      "repository": "punnaraj/secure-bootstrap-package",
+      "classification": "needs-review",
+      "normalization_status": "needs-review",
+      "notes": "Installed skill body references package-contract/cloudflare references, scripts, and bootstrap assets not exposed in the readable skill resource; publishing the entrypoint alone would create a broken skill package."
+    },
+    {
+      "repository": "punnaraj/subagent-driven-development-with-evidence-gates",
+      "classification": "needs-review",
+      "normalization_status": "needs-review",
+      "notes": "Repository name diverges from installed `subagent-driven-development`; requires reconciliation before assigning canonical skill identity."
+    },
+    {
+      "repository": "punnaraj/raos-skills",
+      "classification": "empty-placeholder",
+      "normalization_status": "skipped-empty",
+      "notes": "Repository was listed with no substantive repository size/content evidence in the discovery pass; no skill behavior was fabricated from the name."
+    },
+    {
+      "repository": "punnaraj/raos-skills-set",
+      "classification": "empty-placeholder",
+      "normalization_status": "skipped-empty",
+      "notes": "Repository was listed with no substantive repository size/content evidence in the discovery pass; no skill behavior was fabricated from the name."
+    }
+  ]
+}
