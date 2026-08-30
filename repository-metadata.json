@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "repository_type": "skill-collection",
+  "name": "skills",
+  "version": "0.1.0",
+  "version_source": "normalization-baseline",
+  "description": "Central repository for collecting, indexing, comparing, and distilling reusable agent skills from multiple sources while preserving provenance.",
+  "source_repository": "punnaraj/skills",
+  "status": "active-corpus",
+  "canonical_roles": [
+    "skill-catalog",
+    "source-registry",
+    "cross-vendor-pattern-map",
+    "normalization-control-plane"
+  ],
+  "provenance_policy": "Preserve source identity, do not silently merge, reuse by reference where possible."
+}
