@@ -1,0 +1,4343 @@
+{
+  "date": "2026-11-01",
+  "scope": "136 personal installed packages; 111 names. Compared 280 plugin-cache SKILL.md plus system skills, central GitHub registry, upstream heads/tags history and selected upstream repositories. Not a forensic scan of offline home computers or every connected cloud storage.",
+  "status_semantics": "Exact means identical SKILL.md bytes, not whole package, import date, authorship or deployment provenance. Unknown means not established, not permanently lost.",
+  "packages": [
+    {
+      "folder": "skill-6a800bafdeb08191b97ff1e3b50a22a8",
+      "name": "imagegen",
+      "files": [
+        "SKILL.md",
+        "LICENSE.txt",
+        "agents/openai.yaml",
+        "references/codex-network.md",
+        "references/cli.md",
+        "references/sample-prompts.md",
+        "references/image-api.md",
+        "references/prompting.md",
+        "assets/imagegen-small.svg",
+        "assets/icon.svg",
+        "assets/imagegen.png",
+        "scripts/image_gen.py",
+        "scripts/remove_chroma_key.py"
+      ],
+      "sha256": "59981d23519222bcecf1be48bb37730bbc50539ceb0e35ad09fcef98a3df19d3",
+      "cache_candidates": [
+        "/root/.codex/skills/.system/imagegen/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "4285e5e6419e87bb2250daf2cafe099c1aab1e80",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.9,
+          "/root/.codex/skills/.system/imagegen/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "assets/variants"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800bbab640819185de5d83811934f7",
+      "name": "openai-docs",
+      "files": [
+        "SKILL.md",
+        "LICENSE.txt",
+        "agents/openai.yaml",
+        "references/upgrade-guide.md",
+        "references/prompting-guide.md",
+        "references/mcp-diagnostics.md",
+        "references/model-selection.md",
+        "references/model-migration.md",
+        "references/upgrading-to-gpt-5p6-sol.md",
+        "references/official-docs.md",
+        "references/codex-self-knowledge.md",
+        "references/latest-model.md",
+        "assets/openai.png",
+        "assets/openai-small.svg",
+        "assets/icon.svg",
+        "scripts/resolve-latest-model-info.cjs",
+        "scripts/fetch-codex-manual.mjs",
+        "scripts/resolve-latest-model-info"
+      ],
+      "sha256": "7cb8fa1b2a0c635b5c61ffe1da7b8594a7ea0fce5b71e8d523e2025d88b2a05e",
+      "cache_candidates": [
+        "/root/.codex/skills/.system/openai-docs/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/codex-self-knowledge.md",
+        "references/mcp-diagnostics.md",
+        "references/model-migration.md",
+        "references/model-selection.md",
+        "references/official-docs.md"
+      ],
+      "missing_links": [],
+      "git_blob": "f74454101e37f0a3ad8219c1b2e770ba77586fb9",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.974,
+          "/root/.codex/skills/.system/openai-docs/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800bc3d59c81919cd4f04e4caeed77",
+      "name": "plugin-creator",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/installing-and-updating.md",
+        "references/plugin-json-spec.md",
+        "assets/icon.svg",
+        "assets/plugin-creator-small.svg",
+        "assets/plugin-creator.png",
+        "scripts/update_plugin_cachebuster.py",
+        "scripts/validate_plugin.py",
+        "scripts/create_basic_plugin.py",
+        "scripts/read_marketplace_name.py"
+      ],
+      "sha256": "8fd56316b2c49cbdc657a5d197967a233018e1fada65b00a5dd030dce6499a6e",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "af960ec50c657682a8227a0f6ee980e5f11fee16",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "scripts/quick_validate.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800be87ec481918f52b3202964f18b",
+      "name": "dispatching-parallel-agents",
+      "files": [
+        "SKILL.md",
+        "._SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f0df13f584049059cc5619f90061405b89dcc6e28ab3f2a8517d27d99c7a46a6",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/dispatching-parallel-agents/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "75e7e22cef2e7adc0963e74457cf2664514dee33",
+      "superpowers_historical_exact_paths": [
+        "skills/dispatching-parallel-agents/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "f0e5117fa6bdd2645485d2a8df8d7a107c4bf2af",
+          "paths": [
+            "skills/dispatching-parallel-agents/SKILL.md"
+          ],
+          "blob_sha": "75e7e22cef2e7adc0963e74457cf2664514dee33",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800be87fa08191a813381274a498b4",
+      "name": "receiving-code-review",
+      "files": [
+        "SKILL.md",
+        "._SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "647036bbdab7bf2317e14e079595e984c9030f64295e2b4c0fb57dbeb48f25dd",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/receiving-code-review/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "4c77a10ee338fb7bddec6f5acf3455c8f2e4465a",
+      "superpowers_historical_exact_paths": [
+        "skills/receiving-code-review/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "6b9f1b214ab28a75677a9072d9333075971c333d",
+          "paths": [
+            "skills/receiving-code-review/SKILL.md"
+          ],
+          "blob_sha": "4c77a10ee338fb7bddec6f5acf3455c8f2e4465a",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800be87fcc81918663a000eda6eb76",
+      "name": "requesting-code-review",
+      "files": [
+        "._code-reviewer.md",
+        "SKILL.md",
+        "code-reviewer.md",
+        "._SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "1017ccdd5bc61fab67c654cf118cbdb520464b313073a0a6b9a6b9aa647a3ad6",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/requesting-code-review/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "code-reviewer.md"
+      ],
+      "missing_links": [],
+      "git_blob": "4b8aa605fc2ddf12e90840d2e06015d386c0d68d",
+      "superpowers_historical_exact_paths": [
+        "skills/requesting-code-review/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "f030d6ef88ae28946184d87f7d339743da757651",
+          "paths": [
+            "skills/requesting-code-review/SKILL.md"
+          ],
+          "blob_sha": "4b8aa605fc2ddf12e90840d2e06015d386c0d68d",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800be880808191b2728ad9c80ccb51",
+      "name": "test-driven-development",
+      "files": [
+        "SKILL.md",
+        "._testing-anti-patterns.md",
+        "._SKILL.md",
+        "testing-anti-patterns.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "b5b4717b8b761cce15a6cfe9022e33fd959e0894c0c39d72c9cb49c23486c10e",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/test-driven-development/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "testing-anti-patterns.md"
+      ],
+      "missing_links": [],
+      "git_blob": "60d2609ca56c7177a98f462fb71af77844ce92af",
+      "superpowers_historical_exact_paths": [
+        "skills/test-driven-development/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "9ea7e2b6cb27161545e8d906aebd831d5311f5dd",
+          "paths": [
+            "skills/test-driven-development/SKILL.md"
+          ],
+          "blob_sha": "60d2609ca56c7177a98f462fb71af77844ce92af",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800be880e481918511386fa331379b",
+      "name": "using-superpowers",
+      "files": [
+        "SKILL.md",
+        "._SKILL.md",
+        "agents/openai.yaml",
+        "references/pi-tools.md",
+        "references/._antigravity-tools.md",
+        "references/._codex-tools.md",
+        "references/antigravity-tools.md",
+        "references/._pi-tools.md",
+        "references/codex-tools.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "55379fe7c1c473a02c61961c822996bff30e1320d6921d9062509bc508482c05",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-superpowers/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "8a08873ba07c1437f4f3cfd0d06c333eaf2e2715",
+      "superpowers_historical_exact_paths": [
+        "skills/using-superpowers/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "777cc2fae44673b16b07b82b3ef082c4c77c3ff9",
+          "paths": [
+            "skills/using-superpowers/SKILL.md"
+          ],
+          "blob_sha": "8a08873ba07c1437f4f3cfd0d06c333eaf2e2715",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800bfa47588191874a9ea0e467dc36",
+      "name": "raos-powers",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/evidence-first.md",
+        "references/raos.md",
+        "references/perspective-scope.md",
+        "assets/icon.svg",
+        "scripts/validate-run-record.mjs"
+      ],
+      "sha256": "5d5a01b278e5a18d3e6fc1b8b79c42253deb3f3650d2c9d9ff31a834a6bdf28d",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "74bfd5554a10c577889f0a2cb825aa4cb88ccd1f",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.462,
+          "/root/.codex/plugins/cache/openai-curated-remote/demos/0.1.22/skills/onboarding-setup-pet/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c5764e08191bba52e67e197523a",
+      "name": "raos-bias-expose",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "b53ed56c071b86d925a9c4f96191de50129dba8f317c4001615810f928663ba8",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "fa606f703314730cf265ab380c5aee9cf82d8018",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c579c508191a38468acc388cdbb",
+      "name": "raos-constraint-check",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "a36267f0a43fc45fca8c3ed37fcc7963f052f8448851248b11655cbe26ee479c",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "bb00b923c0fb0b292a057620fe9ca45c54cbfb1a",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c57f24c8191aaf88038d2887d05",
+      "name": "raos-ethics-review",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "7f632e90aad2b5ee7c2d49a3a682789fae483377dc9c2ffaf7214fdfa4ff5bdf",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "b651822a87d09abccca7a17ccaebe225f52e7a2b",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c5814808191960aadab5dd9f89a",
+      "name": "raos-resilience-design",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "c8eedbbd0e2d79cabf1137a7a7279afb7600de147cad92b15cbfa3a302717dcb",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "25f455037c2fdfea7ad3495bbbeb2acea61c78f9",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [
+        "references/data-layers.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c581fb481918eded29f38f6bc7a",
+      "name": "raos-assumption-audit",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f05c6fc6020e4867fd2a215efe4f9cbe044cd26e2143e2ef113c289c8316e54d",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "432d7c309db64e30d4c37e3ceb4387a451cc4015",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c5831f4819192f95ee8323f6f3c",
+      "name": "raos-compliance-score",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "0e71acb75b05e056058b4131e0568b9abc70be26b7fd13a0a8f53459bf52c2db",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "d887c1557962876a769eada2eb7f48cfdedfc1f3",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c585ba881919d65ff73032c88b8",
+      "name": "raos-epistemic-audit",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "89b6beb8bc396a310bd131b3a6240b76e0b41cedfbafe5e8418e03b32afc115b",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "3c961a5c6a2530fa846440e6115b6b9eb77ac2c1",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a800c58f9bc8191b1e3a3828128093f",
+      "name": "raos-feedback-loop",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "10f4f38e7585230613b4df291b1d8f5899ea90194acb4e720583360ca02651b8",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "7d003b5ca8f45c2d086eae73f40e77f7081ae068",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a86e5e25a90819184c9247a3ff37c51",
+      "name": "raos-agent",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/data-layers.md",
+        "references/output-schemas.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "47175dfff0c06431ab784c093e6ebfb9017d0c0b9a80c081efea0e20c731eaad",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "198201f785d2d759198647ad1e4cb0efdbb091d0",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a913c8faf6481919d4baa0ca1912326",
+      "name": "arkcli-agent",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "61d4f8a8d4972d7aad0077e23da95e85e4aa64e23d8ca8477f4f9341fe29268a",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-shared/SKILL.md",
+        "references/agent.md",
+        "references/agent.md#Copy-agent",
+        "references/agent.md#model selection",
+        "references/debug-export.md",
+        "references/events-chat.md",
+        "references/interfaces-gaps.md",
+        "references/mcp-vault.md",
+        "references/session-files.md",
+        "references/session-files.md#environment-setup-script",
+        "references/session-files.md#session-overrides",
+        "references/session-files.md#session-tos-resource",
+        "references/skills.md"
+      ],
+      "missing_links": [
+        "../arkcli-shared/SKILL.md",
+        "references/agent.md",
+        "references/agent.md#Copy-agent",
+        "references/agent.md#model selection",
+        "references/debug-export.md",
+        "references/events-chat.md",
+        "references/interfaces-gaps.md",
+        "references/mcp-vault.md",
+        "references/session-files.md",
+        "references/session-files.md#environment-setup-script",
+        "references/session-files.md#session-overrides",
+        "references/session-files.md#session-tos-resource",
+        "references/skills.md"
+      ],
+      "git_blob": "ac557f6a05b2c6e47c5ce4acad78f8af6504824d",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/agent.md",
+        "references/debug-export.md",
+        "references/events-chat.md",
+        "references/interfaces-gaps.md",
+        "references/mcp-vault.md",
+        "references/session-files.md",
+        "references/skills.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a919311acb481919fb4ef0b60e39f0b",
+      "name": "arkcli-pricing",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "d1277394760cbe9d0d0dca55ea7a348b4705c89bf75aa5aa8dcd1d54607c77bb",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-usage/SKILL.md",
+        "references/arkcli-pricing-models.md",
+        "references/arkcli-pricing-plans.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-usage/SKILL.md",
+        "references/arkcli-pricing-models.md",
+        "references/arkcli-pricing-plans.md"
+      ],
+      "git_blob": "204e1b044b59b64b8a42e058808136f88366f64a",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-pricing-models.md",
+        "references/arkcli-pricing-plans.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91ba39db20819199e7a2468d840192",
+      "name": "plugin-creator",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "71b95b8219644f95d633721e7f7cd3c469edfc8fe50f8415d400dfb2d74bc7b9",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "a1a6504d67a66af480f922db12831f6e5faa16df",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "references/installing-and-updating.md",
+        "references/plugin-json-spec.md",
+        "scripts/create_basic_plugin.py",
+        "scripts/quick_validate.py",
+        "scripts/read_marketplace_name.py",
+        "scripts/update_plugin_cachebuster.py",
+        "scripts/validate_plugin.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91ba53a3548191a471f224576cabd8",
+      "name": "receiving-code-review",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "647036bbdab7bf2317e14e079595e984c9030f64295e2b4c0fb57dbeb48f25dd",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/receiving-code-review/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "4c77a10ee338fb7bddec6f5acf3455c8f2e4465a",
+      "superpowers_historical_exact_paths": [
+        "skills/receiving-code-review/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "6b9f1b214ab28a75677a9072d9333075971c333d",
+          "paths": [
+            "skills/receiving-code-review/SKILL.md"
+          ],
+          "blob_sha": "4c77a10ee338fb7bddec6f5acf3455c8f2e4465a",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91ba88107c8191a09cc93119b4d488",
+      "name": "review-agent",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "07079efd0dc76f05fade424e5dfb048dce1de2df7626e1a4f56292a4f3f92228",
+      "cache_candidates": [
+        "/root/.codex/skills/.system/review-agent/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/skills/.system/review-agent/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "c694020c1c5de0e8fee4e933f55e0f6b3d055d8a",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/skills/.system/review-agent/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91ba9b7bdc81918c510886f62bba71",
+      "name": "secure-bootstrap-package",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "34b53b37022be28ea1efb33d7805e2a4830c54e1a2d8732d6f3c650c672b922c",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "9c2f94e1312a31d242edf2ca73f612ee85fd9b49",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [
+        "assets/bootstrap-template/",
+        "references/cloudflare.md",
+        "references/package-contract.md",
+        "scripts/create-package.sh",
+        "scripts/inspect-package.sh",
+        "scripts/install-cloudflare.sh"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91bb39de288191909c242f78b8f461",
+      "name": "systematic-debugging",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "3b20719eca4f0461cb51a195221320d775dcf03b6859271066a03a5132a6ce7a",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/systematic-debugging/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "b0eca38b3cf9523ea86c9211e96949c8e69d1d1c",
+      "superpowers_historical_exact_paths": [
+        "skills/systematic-debugging/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "90e1721817ff783a200017e395911b9af858285a",
+          "paths": [
+            "skills/systematic-debugging/SKILL.md"
+          ],
+          "blob_sha": "b0eca38b3cf9523ea86c9211e96949c8e69d1d1c",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91bb6919ec81918ab4cd7ba8e0c078",
+      "name": "test-driven-development",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "b5b4717b8b761cce15a6cfe9022e33fd959e0894c0c39d72c9cb49c23486c10e",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/test-driven-development/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "testing-anti-patterns.md"
+      ],
+      "missing_links": [
+        "testing-anti-patterns.md"
+      ],
+      "git_blob": "60d2609ca56c7177a98f462fb71af77844ce92af",
+      "superpowers_historical_exact_paths": [
+        "skills/test-driven-development/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "9ea7e2b6cb27161545e8d906aebd831d5311f5dd",
+          "paths": [
+            "skills/test-driven-development/SKILL.md"
+          ],
+          "blob_sha": "60d2609ca56c7177a98f462fb71af77844ce92af",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91bb7bdb908191904909e58564e8c9",
+      "name": "using-git-worktrees",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e2c3ec142e52868a51af246c620cd76ab648dcf27d6900d47e6ffd07159a9794",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-git-worktrees/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "212c56926e1c9efab0ce0afd756ac2d1fb8f1b58",
+      "superpowers_historical_exact_paths": [
+        "skills/using-git-worktrees/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "d00f4ad4428e99db18619e077b99340fb7158f2f",
+          "paths": [
+            "skills/using-git-worktrees/SKILL.md"
+          ],
+          "blob_sha": "212c56926e1c9efab0ce0afd756ac2d1fb8f1b58",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a91bba9e9588191b6f38071e6f65d85",
+      "name": "verification-before-completion",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "ea52d15aabaf72bc6b558efe2c126f161b53961090ddcd712000273bfe8c7b6c",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/verification-before-completion/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "2f14076e59e6ce5cd6f88007421a85f0bd772520",
+      "superpowers_historical_exact_paths": [
+        "skills/verification-before-completion/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "48410c7f1973bd66569a627ef27ef6619e0ba923",
+          "paths": [
+            "skills/verification-before-completion/SKILL.md"
+          ],
+          "blob_sha": "2f14076e59e6ce5cd6f88007421a85f0bd772520",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93de72bbb48191834ac57488e895e5",
+      "name": "raos-agent",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "47175dfff0c06431ab784c093e6ebfb9017d0c0b9a80c081efea0e20c731eaad",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "198201f785d2d759198647ad1e4cb0efdbb091d0",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [
+        "references/data-layers.md",
+        "references/output-schemas.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93de7cdd1481918f689b14eb2d0d6d",
+      "name": "raos-assumption-audit",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f05c6fc6020e4867fd2a215efe4f9cbe044cd26e2143e2ef113c289c8316e54d",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "432d7c309db64e30d4c37e3ceb4387a451cc4015",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93de8804248191883130cc47a16f9d",
+      "name": "raos-bias-expose",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "bf02bfe92ef3b315f4baa1a07ed407468b4d53332013f341ce4c66c68e3b7051",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "cceae9f23d173a8c129402c18a616cdfc39afc8b",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93de9361f48191a6f8b1502bc9eb10",
+      "name": "raos-compliance-score",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f806bc073784f8123083ca10b56792769cc17df332927a3b56d19aed418efedd",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "f06b72f2eb3336589557802da43a751b05734287",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93de9d88288191a4c074ee709c5086",
+      "name": "raos-constraint-check",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "612fc989db1bfcb2594f5a1bde02967b95d35d944da99ebaa98e8f19c18bde5a",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "8e289433a5a07c8bbc723dc3e3405fef88020299",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93deb613708191b4de6d53c6b0889c",
+      "name": "raos-epistemic-audit",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e7b12ea0e38390598159179e28a9dca521c1da5fd0a392e141bd0e25798cf659",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "e81ae19f83f9c0fb5b89ad98dce648f0cb68e526",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dec821a081918ca3df14b343a14c",
+      "name": "raos-resilience-design",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "fd83ec10d37edb1aa739404bac06818b65692f6f0f85e5be1180c939007da279",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "2ba9f21f9e1a46d78bf9d1d994dc327788198803",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93ded26b108191acd2a574466ddfac",
+      "name": "raos-longevity-check",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "4dac3e1538914bc2ec05f74e59467bacf79a0f6b740a0cf710ad473127c8090e",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "913fa8babbe166405af5a4261e276524e9a85b9a",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dedc0f2881919dd63bee2ee71139",
+      "name": "raos-feedback-loop",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "8f81a6a0fb2d5d5db6b12acc1b02c4ccdb990adfa3cbbb6af2ab2b7d508b6051",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "d0b1603acfc5287d20314d92ea92f91d580a633c",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dee777bc81918fbfc561cf35b834",
+      "name": "raos-ethics-review",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "dcc5b00bc2fb949936907f227b6290abc319fea8a3d2516f69a67d2a75fcc198",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "269be49f801bf1d72eaefe66f8a36e8f6b1ba8ae",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df34f1fc8191a6c1512147d42010",
+      "name": "arkcli-api-explorer",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f98c55d64c6537e9d685ddb3f2cba8693e6f4a616e04350a0e94bb075fbf2f07",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-api.md",
+        "references/evals.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-api.md",
+        "references/evals.md"
+      ],
+      "git_blob": "f48f7bb9e33e3b5ffed0918c390925a76ee5f2c9",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-api.md",
+        "references/evals.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df42020881918aef45a23711696c",
+      "name": "arkcli-auth",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "55438901d16b9db7602d6746a05a8ce93a68ad62f4217758bea79a4fd573e91b",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-auth-login.md",
+        "references/arkcli-auth-status.md",
+        "references/arkcli-auth-whoami.md",
+        "references/auth-modes.md",
+        "references/evals.md",
+        "references/identity-resolution.md",
+        "references/realname-gate.md"
+      ],
+      "missing_links": [
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-auth-login.md",
+        "references/arkcli-auth-status.md",
+        "references/arkcli-auth-whoami.md",
+        "references/auth-modes.md",
+        "references/evals.md",
+        "references/identity-resolution.md",
+        "references/realname-gate.md"
+      ],
+      "git_blob": "ccd5c583428ed56fe9c9f8bc16dca445490fd746",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-auth-login.md",
+        "references/arkcli-auth-status.md",
+        "references/arkcli-auth-whoami.md",
+        "references/auth-modes.md",
+        "references/evals.md",
+        "references/identity-resolution.md",
+        "references/realname-gate.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df5014588191846e5089a36eaf7c",
+      "name": "arkcli-billing",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "2a22e741820ae9922bc3147da2b246ee446ae80e798b0f3fbfab5d1086af3e58",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-pricing/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-usage/SKILL.md",
+        "references/arkcli-billing-list.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-pricing/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-usage/SKILL.md",
+        "references/arkcli-billing-list.md"
+      ],
+      "git_blob": "9c8d7b49c0381aa63f9d9b0e8464d166b79a3e7c",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-billing-list.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df5d643c8191ba49501b2264f81b",
+      "name": "arkcli-chat",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "c2623a814f8d7c0dc056dc27e85a8ff60049bbe6284cf21797efe8d48d655f3a",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-shared/references/profile-defaults.md",
+        "references/arkcli-chat.md",
+        "references/caching-thinking.md",
+        "references/chat-meta.md",
+        "references/stream-events.md",
+        "references/text-format.md",
+        "references/tools.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-shared/references/profile-defaults.md",
+        "references/arkcli-chat.md",
+        "references/caching-thinking.md",
+        "references/chat-meta.md",
+        "references/stream-events.md",
+        "references/text-format.md",
+        "references/tools.md"
+      ],
+      "git_blob": "0324513d97d63a8237a485f8d535640b2dcca923",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-chat.md",
+        "references/caching-thinking.md",
+        "references/chat-meta.md",
+        "references/profile-defaults.md",
+        "references/stream-events.md",
+        "references/text-format.md",
+        "references/tools.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df68bc648191ae7dfc9629ce19ed",
+      "name": "arkcli-config",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "7b4c39dbb1266db89d6ba25e8d3701a7ef6d6335de03925d605c8ee1504fdfb5",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-config-init.md",
+        "references/arkcli-config-profile.md",
+        "references/evals.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-config-init.md",
+        "references/arkcli-config-profile.md",
+        "references/evals.md"
+      ],
+      "git_blob": "5b6fab086f36cd6c34dd49416b959fb0b93ce189",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-config-init.md",
+        "references/arkcli-config-profile.md",
+        "references/evals.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df7e782081919de713b00ebec79e",
+      "name": "arkcli-custommodel",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "a3bc4baae305022e278467fae8c981959a8ee3bb9f674318fd0cef91e9514deb",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-api-explorer/SKILL.md",
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-train-finetune/SKILL.md",
+        "references/arkcli-custommodel-available-quantizations.md",
+        "references/arkcli-custommodel-delete.md",
+        "references/arkcli-custommodel-get.md",
+        "references/arkcli-custommodel-list.md",
+        "references/arkcli-custommodel-quantize.md",
+        "references/arkcli-custommodel-update.md",
+        "references/arkcli-custommodel-upload.md",
+        "references/evals.md"
+      ],
+      "missing_links": [
+        "../arkcli-api-explorer/SKILL.md",
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-train-finetune/SKILL.md",
+        "references/arkcli-custommodel-available-quantizations.md",
+        "references/arkcli-custommodel-delete.md",
+        "references/arkcli-custommodel-get.md",
+        "references/arkcli-custommodel-list.md",
+        "references/arkcli-custommodel-quantize.md",
+        "references/arkcli-custommodel-update.md",
+        "references/arkcli-custommodel-upload.md",
+        "references/evals.md"
+      ],
+      "git_blob": "8864e0ae7b734c515c17b40a0b03de1904f85047",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-custommodel-available-quantizations.md",
+        "references/arkcli-custommodel-delete.md",
+        "references/arkcli-custommodel-get.md",
+        "references/arkcli-custommodel-list.md",
+        "references/arkcli-custommodel-quantize.md",
+        "references/arkcli-custommodel-update.md",
+        "references/arkcli-custommodel-upload.md",
+        "references/evals.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df899edc8191ba12e72d8b3b4e87",
+      "name": "arkcli-deploy",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "4676351726365e842b64f5a24029bbc1da1752dfd54a2775844bcf9972cf1de0",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-shared/references/profile-defaults.md",
+        "references/arkcli-deploy.md"
+      ],
+      "missing_links": [
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-shared/references/profile-defaults.md",
+        "references/arkcli-deploy.md"
+      ],
+      "git_blob": "f89e6be3107c0b63ccacab12c8b86280f395196c",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-deploy.md",
+        "references/profile-defaults.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93df9e6a688191a0e125120a6df3d7",
+      "name": "arkcli-gen",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "7289c636e853ddfa4fcab508375cdb3fa85eebca0e26913bc4b676ac316eb596",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-doctor/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-shared/references/profile-defaults.md",
+        "references/arkcli-gen.md",
+        "references/gen-meta.md",
+        "references/image-stream.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-doctor/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-shared/references/profile-defaults.md",
+        "references/arkcli-gen.md",
+        "references/gen-meta.md",
+        "references/image-stream.md"
+      ],
+      "git_blob": "0680f7a969335717944d893cdbc6bd419636eae7",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-gen.md",
+        "references/gen-meta.md",
+        "references/image-stream.md",
+        "references/profile-defaults.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dfa9bb648191a7d44a729e672036",
+      "name": "arkcli-helper",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "9724219c1ed324953cb7681031fd5ecfbba4f157ca8403c45f41b3f8fe780b2f",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-connect/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-plans/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-helper.md",
+        "references/evals.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-connect/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-plans/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-helper.md",
+        "references/evals.md"
+      ],
+      "git_blob": "81e8583243043f815d92a555bbce8c9faa125aa3",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-helper.md",
+        "references/evals.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dfb4b59081919d7a941401e5ec8e",
+      "name": "arkcli-iam",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "ed15bc290bd35c3dd5ef6495a2f5c7b1fe50515b420847772f175042cd7f8dbe",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-api-explorer/SKILL.md",
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-plans/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-iam-userid.md"
+      ],
+      "missing_links": [
+        "../arkcli-api-explorer/SKILL.md",
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-plans/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-iam-userid.md"
+      ],
+      "git_blob": "06f6e401d924c2e0fef084a049f0f61c23058a4e",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-iam-userid.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dfce07608191bb850378d2a36f2e",
+      "name": "arkcli-models",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "93b56da3c0a2ec86eba6b6f7b1cd1ab9ce590c3a6277e556cae18be7e36c39b1",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-api-explorer/SKILL.md",
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-models-activate.md",
+        "references/arkcli-models-get.md",
+        "references/arkcli-models-list.md",
+        "references/arkcli-models-scenario-table.md",
+        "references/arkcli-models-search.md"
+      ],
+      "missing_links": [
+        "../arkcli-api-explorer/SKILL.md",
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-models-activate.md",
+        "references/arkcli-models-get.md",
+        "references/arkcli-models-list.md",
+        "references/arkcli-models-scenario-table.md",
+        "references/arkcli-models-search.md"
+      ],
+      "git_blob": "bc07f137c22f11f12b0c9fcb177f62d2d3b9cd01",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-models-activate.md",
+        "references/arkcli-models-get.md",
+        "references/arkcli-models-list.md",
+        "references/arkcli-models-scenario-table.md",
+        "references/arkcli-models-search.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dfdac5548191b2c4c7bd7c18848a",
+      "name": "arkcli-onboard",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "ec065aee469d6eadb19629d891646dd6c8a11ae2056e912abde9a5f1b4730115",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/references/realname-gate.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/evals.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/references/realname-gate.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/evals.md"
+      ],
+      "git_blob": "40e408241ff1cd6ddc7dfb4a7382dd093a32beda",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/evals.md",
+        "references/realname-gate.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dff3e820819190c28e7b6ea8690f",
+      "name": "arkcli-pricing",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "d1277394760cbe9d0d0dca55ea7a348b4705c89bf75aa5aa8dcd1d54607c77bb",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-usage/SKILL.md",
+        "references/arkcli-pricing-models.md",
+        "references/arkcli-pricing-plans.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "../arkcli-usage/SKILL.md",
+        "references/arkcli-pricing-models.md",
+        "references/arkcli-pricing-plans.md"
+      ],
+      "git_blob": "204e1b044b59b64b8a42e058808136f88366f64a",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-pricing-models.md",
+        "references/arkcli-pricing-plans.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93dfff79dc819195ed0a94a1c4808b",
+      "name": "arkcli-profile",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "12cea1aca8978ce65702570b4cd55c3be7e972ffe6d8555440f442d5ab3a3063",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-resources/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-profile-create.md",
+        "references/arkcli-profile-keys.md",
+        "references/arkcli-profile-set-default.md",
+        "references/evals.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-resources/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-profile-create.md",
+        "references/arkcli-profile-keys.md",
+        "references/arkcli-profile-set-default.md",
+        "references/evals.md"
+      ],
+      "git_blob": "cf86413203fa9b59d58a369a93485b80da886267",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-profile-create.md",
+        "references/arkcli-profile-keys.md",
+        "references/arkcli-profile-set-default.md",
+        "references/evals.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e00b9be08191b815bbdc836603b5",
+      "name": "arkcli-resources",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "b774ff8d80e38b03c45b5288166ae852487bccfb4d9c6060d263d0ba10c8af27",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md"
+      ],
+      "missing_links": [
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-profile/SKILL.md",
+        "../arkcli-shared/SKILL.md"
+      ],
+      "git_blob": "b27abc83e2b1a57b4301a6b040a028719a38c2e4",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e0189bbc8191ab03879e784ebf2a",
+      "name": "arkcli-shared",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "de4b74c46feedbd2c15908357bc034ff920b42fce95a87da8a566552d9e1a45c",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/references/auth-modes.md",
+        "../arkcli-auth/references/identity-resolution.md",
+        "../arkcli-auth/references/realname-gate.md",
+        "../arkcli-config/SKILL.md",
+        "references/global-flags.md",
+        "references/profile-defaults.md",
+        "references/troubleshooting.md",
+        "references/update.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/references/auth-modes.md",
+        "../arkcli-auth/references/identity-resolution.md",
+        "../arkcli-auth/references/realname-gate.md",
+        "../arkcli-config/SKILL.md",
+        "references/global-flags.md",
+        "references/profile-defaults.md",
+        "references/troubleshooting.md",
+        "references/update.md"
+      ],
+      "git_blob": "8f3161e1458fdf5d0c89e35dd4bcfaf47611d7d4",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/auth-modes.md",
+        "references/global-flags.md",
+        "references/identity-resolution.md",
+        "references/profile-defaults.md",
+        "references/realname-gate.md",
+        "references/troubleshooting.md",
+        "references/update.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e025614c8191b54ced828eeea697",
+      "name": "arkcli-train-finetune",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "8a3f6b56c2e9530d74cfe175e4c2ecad8ab3aaab555589b1be40a9ff0ef3ec33",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "https://docs.byteplus.com/en/docs/ModelArk/1099459",
+        "https://docs.byteplus.com/en/docs/ModelArk/1099461",
+        "references/create.md",
+        "references/evals.md",
+        "references/export-deploy.md",
+        "references/list.md",
+        "references/manage.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-infer-endpoint/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/create.md",
+        "references/evals.md",
+        "references/export-deploy.md",
+        "references/list.md",
+        "references/manage.md"
+      ],
+      "git_blob": "bb840479a3bd49ab459d3ffd2bc4972bf95e9807",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/create.md",
+        "references/evals.md",
+        "references/export-deploy.md",
+        "references/list.md",
+        "references/manage.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e03305b481919e211fcd0248fc12",
+      "name": "arkcli-understand",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "bfdd2f1aea38096421e82b71b4cea42e591b315f0675eedcf755768cdd046ea1",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/references/auth-modes.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-understand.md",
+        "references/evals.md",
+        "references/sub-skills.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/references/auth-modes.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-models/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-understand.md",
+        "references/evals.md",
+        "references/sub-skills.md"
+      ],
+      "git_blob": "d270c162afc11249cb1a7b3c386374ea6ceef1f5",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-understand.md",
+        "references/auth-modes.md",
+        "references/evals.md",
+        "references/sub-skills.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e04035288191a609414fa69a8c98",
+      "name": "arkcli-usage",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e5803a26c0762d4d8ef2ddc055015fe502b1a417c4640d3f0e6abc924b15a0b8",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-billing/SKILL.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-plans/SKILL.md",
+        "../arkcli-pricing/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-usage-balance.md",
+        "references/arkcli-usage-plan.md",
+        "references/arkcli-usage-seats.md",
+        "references/arkcli-usage-stats.md"
+      ],
+      "missing_links": [
+        "../arkcli-auth/SKILL.md",
+        "../arkcli-billing/SKILL.md",
+        "../arkcli-chat/SKILL.md",
+        "../arkcli-config/SKILL.md",
+        "../arkcli-deploy/SKILL.md",
+        "../arkcli-gen/SKILL.md",
+        "../arkcli-plans/SKILL.md",
+        "../arkcli-pricing/SKILL.md",
+        "../arkcli-shared/SKILL.md",
+        "references/arkcli-usage-balance.md",
+        "references/arkcli-usage-plan.md",
+        "references/arkcli-usage-seats.md",
+        "references/arkcli-usage-stats.md"
+      ],
+      "git_blob": "9434fa882126f6852d2b186affc9cff964c818e6",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
+      "registry_hash_matches_entrypoint": false,
+      "absent_literal_support_paths": [
+        "references/arkcli-usage-balance.md",
+        "references/arkcli-usage-plan.md",
+        "references/arkcli-usage-seats.md",
+        "references/arkcli-usage-stats.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e04c71e0819193e324ad55d6def2",
+      "name": "brainstorming",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e14914605f640e0841758e45d0ab2a53243b59b921f929e47921c99668f2e61d",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/brainstorming/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "b0d52b258929b75d408fa4292b3f078a1104f078",
+      "superpowers_historical_exact_paths": [
+        "skills/brainstorming/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "5a0f895387c53e26148db5b81c4f62368e262174",
+          "paths": [
+            "skills/brainstorming/SKILL.md"
+          ],
+          "blob_sha": "b0d52b258929b75d408fa4292b3f078a1104f078",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e058638c81918e8d9fe0d384715b",
+      "name": "dispatching-parallel-agents",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "004c0dd7ae8e91345ef0165fb936377dcdf353d799deff596f8b19d6738b8f08",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/dispatching-parallel-agents/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "00a4d21860b71d96eae55852edab415c59b074a1",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.933,
+          "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/dispatching-parallel-agents/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "obra/superpowers; installed content differs from inspected historical/current matches",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e064d08c81919d3e46c4175d08d2",
+      "name": "distill-conversations",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "6d4c6d8bcc8ad1a2985075a3a3ee0807ca24bde9cb25666c6632d8766c2c12cf",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "9e6bef219fa0ce2b42be78ca5cc788dcd4cdc59b",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [
+        "assets/bundle-template/",
+        "references/artifact-contract.md",
+        "scripts/conversation_bundle.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e0748c4c819180e8d59c0fe91060",
+      "name": "executing-plans",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "bbd8d28bb655a52817cc129ce49f9e46fa7c6303f72ed5de95bfe914ef8e0ce8",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/executing-plans/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "075a1038f1b98181c54193df1b6bcf0ac8b302f0",
+      "superpowers_historical_exact_paths": [
+        "skills/executing-plans/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "711d895ce736cbcc5fb0c219ea3f49277f17fa8c",
+          "paths": [
+            "skills/executing-plans/SKILL.md"
+          ],
+          "blob_sha": "075a1038f1b98181c54193df1b6bcf0ac8b302f0",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e080ecc48191adad44179beb1340",
+      "name": "finishing-a-development-branch",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e6d4a812de900d33c6eacfb40747f99427f25c304a7b7099120f9373b115a47f",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/finishing-a-development-branch/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "7f5337aaf9efff305db15836412106216dae4756",
+      "superpowers_historical_exact_paths": [
+        "skills/finishing-a-development-branch/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "4e3707fbbe648b5599c0b65080f053bfca7552a1",
+          "paths": [
+            "skills/finishing-a-development-branch/SKILL.md"
+          ],
+          "blob_sha": "7f5337aaf9efff305db15836412106216dae4756",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e08f46ec8191bed0d46d3f661151",
+      "name": "imagegen",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
+      "cache_candidates": [
+        "/root/.codex/skills/.system/imagegen/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/skills/.system/imagegen/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "c39b1f921ce679f08416ab16ceb01945835bb950",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/skills/.system/imagegen/SKILL.md",
+      "absent_literal_support_paths": [
+        "assets/variants",
+        "references/cli.md",
+        "references/codex-network.md",
+        "references/image-api.md",
+        "references/prompting.md",
+        "references/sample-prompts.md",
+        "scripts/image_gen.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e09a472881918425dc4539d962bc",
+      "name": "operating-evidence-gates",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "bdd4736a04dfd1c8c0e6ff2e7b7e2bb3edf9ac0151d5badabc690c516170fbc6",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/protocol.md"
+      ],
+      "missing_links": [
+        "references/protocol.md"
+      ],
+      "git_blob": "8ad7699719618faa17384a41ff061cea7bac1c9e",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [
+        "references/protocol.md",
+        "scripts/validate-decision.mjs"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e0a4f8c08191a9696a722f6bc8fb",
+      "name": "plugin-creator",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "71b95b8219644f95d633721e7f7cd3c469edfc8fe50f8415d400dfb2d74bc7b9",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "a1a6504d67a66af480f922db12831f6e5faa16df",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "references/installing-and-updating.md",
+        "references/plugin-json-spec.md",
+        "scripts/create_basic_plugin.py",
+        "scripts/quick_validate.py",
+        "scripts/read_marketplace_name.py",
+        "scripts/update_plugin_cachebuster.py",
+        "scripts/validate_plugin.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e0ca851c8191905f3405534b46f7",
+      "name": "raos-powers",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "5d5a01b278e5a18d3e6fc1b8b79c42253deb3f3650d2c9d9ff31a834a6bdf28d",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "74bfd5554a10c577889f0a2cb825aa4cb88ccd1f",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.462,
+          "/root/.codex/plugins/cache/openai-curated-remote/demos/0.1.22/skills/onboarding-setup-pet/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [
+        "references/evidence-first.md",
+        "references/perspective-scope.md",
+        "references/raos.md",
+        "scripts/validate-run-record.mjs"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e0da13348191a85e46bbb2c1a0a6",
+      "name": "receiving-code-review",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "647036bbdab7bf2317e14e079595e984c9030f64295e2b4c0fb57dbeb48f25dd",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/receiving-code-review/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "4c77a10ee338fb7bddec6f5acf3455c8f2e4465a",
+      "superpowers_historical_exact_paths": [
+        "skills/receiving-code-review/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "6b9f1b214ab28a75677a9072d9333075971c333d",
+          "paths": [
+            "skills/receiving-code-review/SKILL.md"
+          ],
+          "blob_sha": "4c77a10ee338fb7bddec6f5acf3455c8f2e4465a",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e0ed7aa4819194363ba66e9ddb8a",
+      "name": "review-agent",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "07079efd0dc76f05fade424e5dfb048dce1de2df7626e1a4f56292a4f3f92228",
+      "cache_candidates": [
+        "/root/.codex/skills/.system/review-agent/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/skills/.system/review-agent/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "c694020c1c5de0e8fee4e933f55e0f6b3d055d8a",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/skills/.system/review-agent/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e0fa39d081919c8edf467635b6ce",
+      "name": "secure-bootstrap-package",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "34b53b37022be28ea1efb33d7805e2a4830c54e1a2d8732d6f3c650c672b922c",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "9c2f94e1312a31d242edf2ca73f612ee85fd9b49",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [
+        "assets/bootstrap-template/",
+        "references/cloudflare.md",
+        "references/package-contract.md",
+        "scripts/create-package.sh",
+        "scripts/inspect-package.sh",
+        "scripts/install-cloudflare.sh"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e113453c8191b4d7e6dc0a7ff545",
+      "name": "skill-installer",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "d68b77e5bbb34dedab89d134da52855f140fc4b4299b80104f534e3b9e98f8ee",
+      "cache_candidates": [
+        "/root/.codex/skills/.system/skill-installer/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/skills/.system/skill-installer/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "030135b6e015f3c4b9976d80f4f46dbd8487b016",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/skills/.system/skill-installer/SKILL.md",
+      "absent_literal_support_paths": [
+        "scripts/install-skill-from-github.py",
+        "scripts/list-skills.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e1236b5c81919f96fdeb72d669f4",
+      "name": "subagent-driven-development",
+      "files": [
+        "spec-reviewer-prompt.md",
+        "SKILL.md",
+        "code-quality-reviewer-prompt.md",
+        "implementer-prompt.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "905a2b9be59b734dbe166525ad31dcaaf712a75926135adee1f554557aba5744",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/subagent-driven-development/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "ea7ac8fd8bca19812115831e665a620099e076ce",
+      "superpowers_historical_exact_paths": [
+        "skills/subagent-driven-development/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+          "paths": [
+            "skills/subagent-driven-development/SKILL.md"
+          ],
+          "blob_sha": "ea7ac8fd8bca19812115831e665a620099e076ce",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e14a31c88191b13093a265eacbd6",
+      "name": "using-git-worktrees",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e2c3ec142e52868a51af246c620cd76ab648dcf27d6900d47e6ffd07159a9794",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-git-worktrees/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "212c56926e1c9efab0ce0afd756ac2d1fb8f1b58",
+      "superpowers_historical_exact_paths": [
+        "skills/using-git-worktrees/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "d00f4ad4428e99db18619e077b99340fb7158f2f",
+          "paths": [
+            "skills/using-git-worktrees/SKILL.md"
+          ],
+          "blob_sha": "212c56926e1c9efab0ce0afd756ac2d1fb8f1b58",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e16434c48191a07d12d2e7768120",
+      "name": "using-superpowers",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "55379fe7c1c473a02c61961c822996bff30e1320d6921d9062509bc508482c05",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/using-superpowers/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "8a08873ba07c1437f4f3cfd0d06c333eaf2e2715",
+      "superpowers_historical_exact_paths": [
+        "skills/using-superpowers/SKILL.md"
+      ],
+      "evidence": [
+        {
+          "repository": "obra/superpowers",
+          "observed_ref": "777cc2fae44673b16b07b82b3ef082c4c77c3ff9",
+          "paths": [
+            "skills/using-superpowers/SKILL.md"
+          ],
+          "blob_sha": "8a08873ba07c1437f4f3cfd0d06c333eaf2e2715",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "obra/superpowers (heads/tags history)",
+      "absent_literal_support_paths": [
+        "references/antigravity-tools.md",
+        "references/codex-tools.md",
+        "references/pi-tools.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a93e17b292881919197eabe783ff12d",
+      "name": "writing-plans",
+      "files": [
+        "SKILL.md",
+        ".gitignore",
+        "skill-metadata.json",
+        ".gitattributes",
+        "README.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "1daaccbfda25b6ac37473b59a12eee95a1752a40d8cac44a8b9faaa30f573afc",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/writing-plans/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "a97bb68cbab2886a3f66b085e32d52a7c0d52279",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.543,
+          "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/writing-plans/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "obra/superpowers; installed content differs from inspected historical/current matches",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a941afc77608191a5896e8bdd97a714",
+      "name": "verification-before-completion",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "677c29d13151467751ee25f0bf94185b2540b0eb59cc032b8ec814abd30d3d4d",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/verification-before-completion/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "00c07a2c1086620cde532bdd22f97b38b0683e03",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.909,
+          "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/verification-before-completion/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "obra/superpowers; installed content differs from inspected historical/current matches",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a94342593508191a3571d45bc3de760",
+      "name": "memory-management",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "95ce6731be5b87acb1a3e8d035a80cd6db7813a34438c099125ec8752188aab2",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "6d8160a2cb561579c8b92d809a635866feb62766",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "productivity/skills/memory-management/SKILL.md",
+          "blob_sha": "f35a89c4fa023ee11afae1b2a68bc017933d9d9a",
+          "exact_entrypoint": false
+        }
+      ],
+      "status": "family-known-version-unresolved",
+      "source": "Anthropic; upstream comparison inspected, exact import baseline unresolved",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a9434838d4c8191bd1e741d2eed3331",
+      "name": "task-management",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "41e4dd3626ccce01558a4786b08c6d0f72565f920dadf84ab2dee1a2feb0e465",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "ba4acbd38f9485c828d5534a8ae4004a12a7cab8",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "productivity/skills/task-management/SKILL.md",
+          "blob_sha": "4ce03af7134985f56881d4d90640f904991868e5",
+          "exact_entrypoint": false
+        }
+      ],
+      "status": "family-known-version-unresolved",
+      "source": "Anthropic; upstream comparison inspected, exact import baseline unresolved",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a993c59e934819180f62c3deac8775e",
+      "name": "template-creator",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f1d14fd2847a2e879611a8b8f872f5dc4676a0607958d015274d2dc61e812deb",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/template-creator/0.2.6/skills/template-creator/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "plugin://google-drive@openai-curated-remote"
+      ],
+      "missing_links": [],
+      "git_blob": "e8d57e5aea094a9f46a6d27b2dcc378220fa23b6",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.462,
+          "/root/.codex/plugins/cache/openai-curated-remote/template-creator/0.2.6/skills/template-creator/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "assets/preview.png",
+        "assets/reference.",
+        "assets/reference.png",
+        "assets/source",
+        "scripts/create-template-skill.mjs"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a9c00d3584c8191b8efe4e496dc996a",
+      "name": "migrate-workflows",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "ec2a615f7c09320f2ea5c2e36f9d7f6c56fa3d42b363e582d84a8073f58d1f5a",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "7a2ab5f21c5096f99d74615f277c3c744fe34ad0",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "Google Antigravity migration docs and local command workflow agree; exact source file/version unverified",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a9c00ff35a08191afb1256f35e5f104",
+      "name": "sites-building",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "373eedd28c9b394e502bca1f2af2c2604f70147d5de1ee26865a675e0579f8c4",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/authentication.md",
+        "references/persistence-and-storage.md",
+        "references/sqlite.md"
+      ],
+      "missing_links": [
+        "references/authentication.md",
+        "references/persistence-and-storage.md",
+        "references/sqlite.md"
+      ],
+      "git_blob": "6b3c2946627e6b857c8ae1e49e3825ce572ae491",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "references/authentication.md",
+        "references/persistence-and-storage.md",
+        "references/sqlite.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6a9c010acd648191930eecd74951db91",
+      "name": "sites-hosting",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "68e6dbf67408a80defc618263e8633c9dc237eae21dd7dfbf32879dcb18904ad",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "plugin://openai-developers@openai-curated-remote"
+      ],
+      "missing_links": [],
+      "git_blob": "938f5c27cf512d54f14d642bf584d1b77b516d2d",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "scripts/package-site.sh"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aa1414d77ac8191bc3de11158834f6b",
+      "name": "visualize",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e64cdd5dca2d5ef66b0972ce4fbe941e14acd75f3c2550c150dacc5936c7470c",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/work-visualize/0.1.5/skills/visualize/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "8a938b1e7ca1c36d5f251f1c318277ee1fe39203",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "provider-family-candidate",
+      "source": "OpenAI host/plugin skill family; current equivalent or host-specific content, historical imported package/version unverified",
+      "absent_literal_support_paths": [
+        "scripts/render.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aa1421d40588191beae460c7edddb38",
+      "name": "system-connector",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "ed86af41b5a29c4afcef5581d260313f89c6281ddf565078e9a3531a38391514",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "reference/credentials.md",
+        "reference/discovery.md",
+        "reference/install.md",
+        "reference/output_skill_md.md",
+        "reference/research.md"
+      ],
+      "missing_links": [
+        "reference/credentials.md",
+        "reference/discovery.md",
+        "reference/install.md",
+        "reference/output_skill_md.md",
+        "reference/research.md"
+      ],
+      "git_blob": "1499d175894412253cf328adcd0e01ff0484bd69",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [
+        "reference/credentials.md",
+        "reference/discovery.md",
+        "reference/install.md",
+        "reference/output_mcp_config.md",
+        "reference/output_mcp_server.md",
+        "reference/output_skill_md.md",
+        "reference/research.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aa5adfe628081918e579d134f7ef7aa",
+      "name": "workspace-memory",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "1bf41507b6ec3de33567c8257de777013569a16f416caa05fd03022c04f90627",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "dc://...",
+        "dc://w/{workspaceId}/c/{chatId}/m/{messageIndex}"
+      ],
+      "missing_links": [],
+      "git_blob": "122f0da29628aa83766623388545706aa73d7033",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaaa087f39c81919588d3c0d79ad270",
+      "name": "knowledge-base-management",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/example-reference.md",
+        "references/knowledge-base-management.md",
+        "assets/icon.svg",
+        "scripts/example.mjs"
+      ],
+      "sha256": "12d2da903874cafe8f45e1200b4b710e41643920a49fb5626d94ccabfcd30fcd",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/knowledge-base-management.md"
+      ],
+      "missing_links": [],
+      "git_blob": "0a9799e5c50097bccb178957a114f1192f02d8da",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc3dfb348191a827d160adbe66ff",
+      "name": "executive-onedrive-architect",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/example-reference.md",
+        "assets/icon.svg",
+        "scripts/example.mjs"
+      ],
+      "sha256": "0e4e5e60019619fee641c994f02b157fb62e689e645045a60afe8d353d8b85d6",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "b1fdce7b31ea04fc1874ba3811c177488059485e",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc3e4dbc81919a6db71c2865a749",
+      "name": "extract-design-system",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/outputs.md",
+        "references/workflow.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "e1a08d959b6f6d8d6012bc1dd6b12493dc83f615e32e70117d2fdda33b053c65",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "13bea9d421418a9f191901d9829855bf10c5e96f",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc5721b88191a85cf40080e0acf5",
+      "name": "git-workflow",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "6b99267547fef5c58b8f571bf2563a6123e0318aca6b82cd942e56a384246b3f",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "3c4f2d3347c3cc257fc58f29dfa7d1d09eb0216c",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc5728688191baf90e5af9c02f3f",
+      "name": "frontend-design",
+      "files": [
+        "SKILL.md",
+        "LICENSE.txt",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "b81e2ff87ed8fa4d6c377ccb127a7254c9e6a77e3ae94f21e6b514f7bb2945a0",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "5be498e2585843c7137bf9a74e262f57415de5ce",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/skills",
+          "observed_ref": "ca45fc496a3436251f191354091d557da31c15b5",
+          "path": "skills/frontend-design/SKILL.md",
+          "blob_sha": "a5333457c414d20d625f307df945842c0952ecc3",
+          "exact_entrypoint": false
+        },
+        {
+          "repository": "anthropics/skills",
+          "observed_ref": "00756142ab04c82a447693cf373c4e0c554d1005",
+          "paths": [
+            "skills/frontend-design/SKILL.md"
+          ],
+          "blob_sha": "5be498e2585843c7137bf9a74e262f57415de5ce",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "anthropics/skills (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc573aa08191b5fbf8164037b860",
+      "name": "html-presentation-design",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/slide-design-rules.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "539f85724bea84e31938b3ef96c8e6ae5f2375f8c3849f3dd9765bef4ecc8d95",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../html-presentation-style/SKILL.md",
+        "references/slide-design-rules.md"
+      ],
+      "missing_links": [
+        "../html-presentation-style/SKILL.md"
+      ],
+      "git_blob": "d654017e969539ad82a8fb43c0a8a7f85ac2b3b2",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc6f0b948191a99464445939a220",
+      "name": "mcp-builder",
+      "files": [
+        "SKILL.md",
+        "LICENSE.txt",
+        "reference/mcp_best_practices.md",
+        "reference/node_mcp_server.md",
+        "reference/evaluation.md",
+        "reference/python_mcp_server.md",
+        "agents/openai.yaml",
+        "assets/icon.svg",
+        "scripts/requirements.txt",
+        "scripts/evaluation.py",
+        "scripts/connections.py",
+        "scripts/example_evaluation.xml"
+      ],
+      "sha256": "b1010e90adcb8fd6bf57640df34ab6454fbf7e4216e150a4620f7caccadc4e63",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "./reference/evaluation.md",
+        "./reference/mcp_best_practices.md",
+        "./reference/node_mcp_server.md",
+        "./reference/python_mcp_server.md"
+      ],
+      "missing_links": [],
+      "git_blob": "c9ef8a261f80e0c37dc73300ce90679e946c4407",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/skills",
+          "observed_ref": "ca45fc496a3436251f191354091d557da31c15b5",
+          "path": "skills/mcp-builder/SKILL.md",
+          "blob_sha": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
+          "exact_entrypoint": false
+        },
+        {
+          "repository": "anthropics/skills",
+          "observed_ref": "83291af582d21f5418854fa628a76686203c2f7a",
+          "paths": [
+            "mcp-builder/SKILL.md"
+          ],
+          "blob_sha": "c9ef8a261f80e0c37dc73300ce90679e946c4407",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-history",
+      "source": "anthropics/skills (heads/tags history)",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc8821488191a40537968a559ee0",
+      "name": "mobile-ios-design",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/ios-navigation.md",
+        "references/hig-patterns.md",
+        "references/swiftui-components.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "2b3b2405aee645a345d137ce93bd86bac65d33da4ad40c4b6f007bf4a51b6c96",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "931c50668b5ebba95d5eced9e2d28463c94c64e5",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "wshobson/agents",
+          "observed_ref": "7e2fb559cf4b824b27f1fec49fe88f7511066d26",
+          "path": "plugins/ui-design/skills/mobile-ios-design/SKILL.md",
+          "blob_sha": "931c50668b5ebba95d5eced9e2d28463c94c64e5",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "wshobson/agents",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc884fcc8191974b5b065a1e595d",
+      "name": "mcp-gh-issues",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg",
+        "kb/triage.md",
+        "kb/overview.md",
+        "scripts/diff-issues.sh",
+        "scripts/fetch-issues.sh",
+        "scripts/extract-triaged-numbers.sh"
+      ],
+      "sha256": "1c8f39617345939bb68b9887aad375385e488204b4ce1aa9f23c2267c680fa67",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "f79d5b8fca7d47489cb83651c27509cbd3f9856b",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc8872848191bef13aefb1d568a8",
+      "name": "mcp-ui-development",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "0720911de92a90021abc512c543bcbf0f950db9b610e84d4f846c697fa841b01",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "29d885a36b207860a1ec8961739c24b8f55d3156",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabc890df88191bd6a3413dc01fae1",
+      "name": "pc-ram-analyzer",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/example-reference.md",
+        "references/common-processes.md",
+        "assets/icon.svg",
+        "scripts/cleanup-ram.ps1",
+        "scripts/example.mjs",
+        "scripts/analyze-ram.ps1"
+      ],
+      "sha256": "a0729517b9ea024050a75476c2f7f31411edfe9e8df8df8b9fa7bdc90c0c2bf7",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/common-processes.md",
+        "scripts/analyze-ram.ps1",
+        "scripts/cleanup-ram.ps1"
+      ],
+      "missing_links": [],
+      "git_blob": "5752eb800c645f83fe18f7ed468f4a754a485f9b",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabca3110c8191b3b5f1d1caf8ea0b",
+      "name": "sentry-daily",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "e0aa968d57589dc91b5ef041fc6ec1809f275cac66a7d5f373b1adfa2f6111d3",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "1cb3013c7136192d5bd5aed5d8ac27ee575d3cd4",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabca4769c8191b0c0b38d36387d12",
+      "name": "writing-skills",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "8f9d3aec28964c05a651cfa07f9915d5f0b94b75fea912de5f5184d8f34436a6",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/writing-skills/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "bd652514a585ab2d824885522cd1c1ce724a93c3",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "obra/superpowers; installed content differs from inspected historical/current matches",
+      "absent_literal_support_paths": [
+        "scripts/quick_validate.py"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aaabca4cfb88191a12afc4d8c6a71c7",
+      "name": "sample-agent-tools",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg",
+        "scripts/analyze-text.mjs"
+      ],
+      "sha256": "2da1debb4a52312e5ccb9f2053a3c7b9ba3a1894e1d300c365e646c812ff4684",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "scripts/analyze-text.mjs"
+      ],
+      "missing_links": [],
+      "git_blob": "122c54f6c3b381b8525eb1203d6c575b561b76c8",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aab6165c5d8819191ce2127d09d0e53",
+      "name": "subagent-driven-development-with-evidence-gates",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "0e35d1495726b4b499e95bf1655e199b41b0036e16d2bd35d33b40d65646da92",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "#evidence-contract-template",
+        "../finishing-a-development-branch/SKILL.md",
+        "../operating-evidence-gates/SKILL.md",
+        "../requesting-code-review/SKILL.md",
+        "../subagent-driven-development/SKILL.md",
+        "../test-driven-development/SKILL.md",
+        "../using-git-worktrees/SKILL.md",
+        "../writing-plans/SKILL.md"
+      ],
+      "missing_links": [
+        "../finishing-a-development-branch/SKILL.md",
+        "../operating-evidence-gates/SKILL.md",
+        "../requesting-code-review/SKILL.md",
+        "../subagent-driven-development/SKILL.md",
+        "../test-driven-development/SKILL.md",
+        "../using-git-worktrees/SKILL.md",
+        "../writing-plans/SKILL.md"
+      ],
+      "git_blob": "913c7a67e0fc85e19a2aaefe237539532b4fa472",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [
+        "scripts/validate-decision.mjs"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6aadbe35fc608191850e656ad768952f",
+      "name": "brainstorming",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "ab5870c53fe258903efd4ca05f9d703475e2f67e5fdf1db8364ff4c8f877b696",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/brainstorming/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "7ad485fcde3c9e9d959522143ddce9c25796c20f",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "obra/superpowers; installed content differs from inspected historical/current matches",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6abb3a15b0288191a878a5334fdfca69",
+      "name": "zero-desktop-commander",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "1a1e425bd1dc55b93bbb34cdbbf4f4f27c581de4178df9127599d7c963d858b2",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "b83157008bd87ddd9c3671858b7e10d71090342e",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [
+        [
+          0.455,
+          "/root/.codex/plugins/cache/openai-curated-remote/presentations-router/0.1.5/skills/presentations-router/SKILL.md"
+        ]
+      ],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6abba161d3648191a9e5a5405f74df21",
+      "name": "html-presentation-style",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/presentation-style-reference.md",
+        "references/slide-authoring-rules.md",
+        "assets/icon.svg",
+        "assets/example-slides.json",
+        "assets/deck-template.html",
+        "scripts/render-presentation.mjs",
+        "scripts/validate-presentation.mjs"
+      ],
+      "sha256": "0fd70cfcebabf41dddaf9af0d9c553e13c6a31a75b620c5797bf88b5f21c7f4d",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "assets/deck-template.html",
+        "references/presentation-style-reference.md",
+        "references/slide-authoring-rules.md",
+        "scripts/render-presentation.mjs",
+        "scripts/validate-presentation.mjs"
+      ],
+      "missing_links": [],
+      "git_blob": "1edbe8b8c8144391ade13e5a654c21c1266f40d8",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6abbb38a0d5c8191a319004ea35de1d4",
+      "name": "cell-probe",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/registry-contract.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "89424fdabcf1d1a6bc4ed76add407cbd9b6d9abdb65d2f26f412757eaddfceeb",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "370942029aac5f65a47a99d631225fe8c6eec2c8",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1508cc0548191a58ae5ccf61f3dc2",
+      "name": "ai-tools-setup",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "092d4e9aeb5e74c2c3bb6781d70aa5c59fcc33cbf7d0c19c3d96d6b70b1ad058",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/claude-desktop-mcp.md",
+        "references/hermes.md",
+        "references/openclaw.md"
+      ],
+      "missing_links": [
+        "references/claude-desktop-mcp.md",
+        "references/hermes.md",
+        "references/openclaw.md"
+      ],
+      "git_blob": "09b242bc149368d7e2802227582753e63c49479e",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [
+        "references/claude-desktop-mcp.md",
+        "references/hermes.md",
+        "references/openclaw.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b06345448191bbb5cc10bce9ef7a",
+      "name": "auth-and-authorization",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "c14872662030d6088c84104abe357b99d602d996b44e4bcd84ff032ec22b957b",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/auth-and-authorization/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/auth-and-authorization/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "a350e2f0eecd9a5ca185f50de0b6b909257dd93e",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/auth-and-authorization/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b06345b08191b356f8a0e19b1527",
+      "name": "boring-by-default",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f5c9aeba38cb2d3e2aa28e471ac7d20b8d8ea8d762c6b463d8619fb65375bd77",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/boring-by-default/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/boring-by-default/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "00c2436ebf16ad0f70b7f01cb58a921d6cfe7a4d",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/boring-by-default/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b0634614819189ffc13d415a51d9",
+      "name": "data-modeling-discipline",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f2605f35529758ab1e9110b88a8fd259b4e04da495efc15b483e1c17d0dc9dcb",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/data-modeling-discipline/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/data-modeling-discipline/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "08b50435bfa74e5cd5cb88f64969a1ae468fa74d",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/data-modeling-discipline/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b0634670819196f6a0d47d31d52d",
+      "name": "debugging-discipline",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "87fe902217abaf530a73d33946c528bdde953aa998934436df9af096a4acd374",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/debugging-discipline/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/debugging-discipline/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "bc3a8eccb865799ac60b524bbd94818cdbf75b04",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/debugging-discipline/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b06346d481918a75c6f5ec970311",
+      "name": "error-handling-as-design",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "f823c86b0ffb27d95417b0971582b5cd351c9013268b11e61187112d9e564332",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/error-handling-as-design/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/error-handling-as-design/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "d63e65e4b373dbd9e123321be6641cfafcbb8e8b",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/error-handling-as-design/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b06347308191aedbe479e78d1a98",
+      "name": "idempotency-and-side-effects",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "90219e0b63ff60167bbaa6bc8aa5950b6bfeefc558fab5ab9ba7b878280ad07b",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/idempotency-and-side-effects/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/idempotency-and-side-effects/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "3915c0aa45e7aca753a31ed1c975cc6277b81489",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/idempotency-and-side-effects/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b063478c8191a3f5f7da0e46991a",
+      "name": "migration-safety",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "b6f59a8d0d4657eae7bb59fd9c00cc42b92e4f68a20783ec8c086a78734b9767",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/migration-safety/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/migration-safety/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "0d5aed0288ca88163e059a01e190e108ee8886cd",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/migration-safety/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b06347e481918fc714e2fdc5a359",
+      "name": "observability-by-default",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "b257b2ad2846474a60be5032d4e09e70d3394002f5f73a3c5853f697530580a8",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/observability-by-default/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/observability-by-default/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "2dfbe912ad7e2c8bf63bb16ab77f9d74e2b5b1c0",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/observability-by-default/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b0634840819192925b0ad12aa7f3",
+      "name": "performance-and-scaling",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "028ac045fd05ee4197064f6363bf5bc132107b84478a3ccc11a36b1ed851c374",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/performance-and-scaling/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/performance-and-scaling/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "250aafdf7678d663ecbc6659a4877f5a68eb1b3a",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/performance-and-scaling/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b063489481919ce95d229112c68b",
+      "name": "query-discipline",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "84deca87e0855d766c355067fe8c21542697be3d838868af26c4de01338ec725",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/query-discipline/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/query-discipline/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "40626607a4cf3fbe7ba4a0590ae95438c0050da4",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/query-discipline/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b06348e88191aa3c305318751770",
+      "name": "security-discipline",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "4e5aa5e5bf80456757fb6d7b95214ed8705c3385327ddc29387c6315fa0b6827",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/security-discipline/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/security-discipline/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "8a03b047dec261a4179655355561444da0b8b7a8",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/security-discipline/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b063494c8191b734c15a863532ad",
+      "name": "testing-with-discernment",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "7cfba6361fcabf1617d5f3dc51b4f9d5b1f2e96fde2ab31d9dcc018916293c42",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/testing-with-discernment/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/testing-with-discernment/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "a4bccbcf137965e05783905007003f62c36ac24e",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/testing-with-discernment/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b06349a48191a63d431d83bbbffc",
+      "name": "think-before-coding",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "7f7065eb4dfed54ce1af63f049d07b9f8d7edaa3437c3a595763d007389b3f93",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/think-before-coding/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/think-before-coding/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "950f0ad80d3701da215c3370bbb5ffc30e71ef3b",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/backend-design/0.2.0/skills/think-before-coding/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b166268c81919b7a3f73615cb535",
+      "name": "analyze",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "4ee816363d944c7a959e43384576d979a414f37fff7071c0bfb8935aae10143e",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../../CONNECTORS.md"
+      ],
+      "missing_links": [
+        "../../CONNECTORS.md"
+      ],
+      "git_blob": "31ce9c58dd4de3038643750373de5b71a2494fa2",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/analyze/SKILL.md",
+          "blob_sha": "31ce9c58dd4de3038643750373de5b71a2494fa2",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b166274c819184f7a9a133756a7c",
+      "name": "create-viz",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "3b13a9c2c9d2b1d36f9c323d952d93f578216f2094bc80d4be6fd4ccbfe9b77d",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../../CONNECTORS.md"
+      ],
+      "missing_links": [
+        "../../CONNECTORS.md"
+      ],
+      "git_blob": "54840e6742d5bf4adf27f8fef02c6dc4dd7d76c0",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/create-viz/SKILL.md",
+          "blob_sha": "54840e6742d5bf4adf27f8fef02c6dc4dd7d76c0",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b16627b481919ea374c380084f38",
+      "name": "data-context-extractor",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/sql-dialects.md",
+        "references/example-output.md",
+        "references/domain-template.md",
+        "references/skill-template.md",
+        "assets/icon.svg",
+        "scripts/package_data_skill.py"
+      ],
+      "sha256": "b0e62ccf991f12e307425f4ca9646fa17a9502dc8fdaf74f677298ff374f48d6",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "166e50bbc9b311ec6f2824af5c64979a4d659751",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/data-context-extractor/SKILL.md",
+          "blob_sha": "1e065695c4f896f542c641ebeac3a80ccad952b6",
+          "exact_entrypoint": false
+        }
+      ],
+      "status": "family-known-version-unresolved",
+      "source": "Anthropic; upstream comparison inspected, exact import baseline unresolved",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b16628088191b2c0ec25e1714c8a",
+      "name": "data-visualization",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "5811e8b3547cda6bc8af118aaf0d7589e8861cdc9facce6372dc78aea99ab87d",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "409cce60f59b463a8386c83cde03dc7e70be93f3",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/data-visualization/SKILL.md",
+          "blob_sha": "409cce60f59b463a8386c83cde03dc7e70be93f3",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b166285c81918fce31ced7cef647",
+      "name": "explore-data",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "af7590fa616360259da712b5ede5f79b817beb854c47a465f95774354988e8a2",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../../CONNECTORS.md"
+      ],
+      "missing_links": [
+        "../../CONNECTORS.md"
+      ],
+      "git_blob": "f1e7032d0abee77903fc3abbfdc7646e383d4993",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/explore-data/SKILL.md",
+          "blob_sha": "f1e7032d0abee77903fc3abbfdc7646e383d4993",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b16628b88191aac6661580474d9f",
+      "name": "sql-queries",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "dbd5a5e2d563d83ca6d4d033206f285f503296eabff4a35545cdb4cb5302bd9a",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "f92e232c67054b078fcc1ee558101163ebdbb87d",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/sql-queries/SKILL.md",
+          "blob_sha": "f92e232c67054b078fcc1ee558101163ebdbb87d",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b16629188191a4762d29dbfb96ed",
+      "name": "statistical-analysis",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "91a15cfc144efffcd622b09827362a73993a3ff30e3a78114801832477c9f8a0",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "59cc87de24a0c1b2b5b1d7ba2d8d10eb314a6557",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/statistical-analysis/SKILL.md",
+          "blob_sha": "59cc87de24a0c1b2b5b1d7ba2d8d10eb314a6557",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b166298081918e1e44afcd569035",
+      "name": "validate-data",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "1e424822043480375b80aef9416227b1c8083af749ca536568716265f79ca54b",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/data-analytics/1.1.1-exp-pages.2/skills/validate-data/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../../CONNECTORS.md"
+      ],
+      "missing_links": [
+        "../../CONNECTORS.md"
+      ],
+      "git_blob": "30a1bac41bf9679dc7d96b7ec59a116f03ec0575",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/validate-data/SKILL.md",
+          "blob_sha": "30a1bac41bf9679dc7d96b7ec59a116f03ec0575",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1b16629ec8191b15ed63ef31ecc51",
+      "name": "write-query",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "4c7ef791db1f23504c457cc52de0d8855d26f176d5acf037260deb1b98e5e34e",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "../../CONNECTORS.md"
+      ],
+      "missing_links": [
+        "../../CONNECTORS.md"
+      ],
+      "git_blob": "ae8333dd4ea9c8baafc242ad8410c1823cbdf792",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [
+        {
+          "repository": "anthropics/knowledge-work-plugins",
+          "observed_ref": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+          "path": "data/skills/write-query/SKILL.md",
+          "blob_sha": "ae8333dd4ea9c8baafc242ad8410c1823cbdf792",
+          "exact_entrypoint": true
+        }
+      ],
+      "status": "exact-upstream-current",
+      "source": "anthropics/knowledge-work-plugins",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ac1fbd6cd588191a4b0e9b7e093e4bf",
+      "name": "systematic-debugging",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "97a769d58e0e32c2e349fda9c8e8237d1597df2c145c50ed42ef34e9e9cbf10d",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/openai-curated-remote/superpowers/7.0.1/skills/systematic-debugging/SKILL.md"
+      ],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "f744fbd12a394dfdc2434a4a81ed4e92d3afb1cf",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "family-known-version-unresolved",
+      "source": "obra/superpowers; installed content differs from inspected historical/current matches",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6acff25c23148191b35b961bb5f93245",
+      "name": "shared-understanding-gateway",
+      "files": [
+        "SKILL.md",
+        "README.md",
+        "agents/openai.yaml",
+        "references/check-in.md",
+        "assets/icon.svg",
+        "tests/check-in-cases.md",
+        "tests/validate_check_in.py"
+      ],
+      "sha256": "f5052420e102ce0d6f4091b64cc21f9a6dc2f7cd8aea2dda75927abe35854f4b",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "24de24bfd7216498fe1a12874b8707e434c5530a",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [
+        "references/action-classification.md",
+        "references/durable-adapter-contract.md"
+      ],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ad04b1744dc8191bd2d8add274015a6",
+      "name": "browser-extension-setup",
+      "files": [
+        "metadata.json",
+        "VERSION",
+        "SKILL.md",
+        "CHANGELOG.md",
+        "README.md",
+        "agents/openai.yaml",
+        "references/history-evidence.md",
+        "references/recorded-preferences.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "30e48a37529ba06fb2450cd21ec7806a5947f411942b427541614be832a97b86",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "8e3bfb213d5a4f4e6c7c8ce16894d2a4fd0c89a8",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ad04dc3eb7081919b4795efb56f9a4d",
+      "name": "nirv-terminal-path",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/routes.md",
+        "assets/icon.svg",
+        "scripts/probe.sh"
+      ],
+      "sha256": "1976838036e8da088a53ab297b3e91d96b0430f11a4e566086825f3f9fb40a64",
+      "cache_candidates": [
+        "/root/.codex/plugins/cache/workspace-directory/terminal-execution-bridge/1.0.1/skills/nirv-terminal-path/SKILL.md"
+      ],
+      "exact_cache_matches": [
+        "/root/.codex/plugins/cache/workspace-directory/terminal-execution-bridge/1.0.1/skills/nirv-terminal-path/SKILL.md"
+      ],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "5967fda344b8ae6a1648dd6f5ed3b9633136298e",
+      "superpowers_historical_exact_paths": [],
+      "evidence": [],
+      "status": "exact-current-cache",
+      "source": "/root/.codex/plugins/cache/workspace-directory/terminal-execution-bridge/1.0.1/skills/nirv-terminal-path/SKILL.md",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ad1f6d14d188191b62f9f39eb4999f2",
+      "name": "github-cli-access-check",
+      "files": [
+        "SKILL.md",
+        "README.md",
+        "agents/openai.yaml",
+        "references/verification.md",
+        "references/provenance.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "6509b8e02d77f6bb3fa82a3cfe51764721b6b7522166e4643a720884d2cf2885",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/provenance.md",
+        "references/verification.md"
+      ],
+      "missing_links": [],
+      "git_blob": "d5d42737c2b26eb485f88d0127186f20e3b6ffc9",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ad3d5df32e08191af3c44adf4edd3b3",
+      "name": "zero-mcp",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "assets/icon.svg"
+      ],
+      "sha256": "7efcb50ead5c350a3a871bf1cbb945148dc402acea82c8bbfd29e6a44d226dd0",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "1b42fc50b9463dcd1b82a91c332157bd5896ead3",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "source-unresolved",
+      "source": "No verified original repository/version in inspected evidence",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ad3dce079948191a5af7b989d2353eb",
+      "name": "mcp-project-review",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/review-checklist.md",
+        "references/evidence-report.md",
+        "references/workflow-origin.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "bc2bc1fced2c133f13bca8516a66cfd87ba8e494a89c5db6fae07af961322b6e",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/evidence-report.md",
+        "references/review-checklist.md",
+        "references/workflow-origin.md"
+      ],
+      "missing_links": [],
+      "git_blob": "5c8844eda46f7e76e481f6d0c51966972da897b6",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6ad4ae5e636c8191b26847a638ad5400",
+      "name": "obsidian-vault-setup",
+      "files": [
+        "SKILL.md",
+        "README.md",
+        "agents/openai.yaml",
+        "references/observed-baseline.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "ba2ba7b58fd224250c2b2f8a781091c3551f03605c57f0072baf8eca988e44db",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/observed-baseline.md"
+      ],
+      "missing_links": [],
+      "git_blob": "23c7c2546c1b5d448ffda4c725e0783cfde84569",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6adb2db36f8881919f5c5eeb97b4bb11",
+      "name": "conversation-extract",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/extraction-schema.md",
+        "assets/icon.svg"
+      ],
+      "sha256": "ef6b3366fdcc654319a44a22dcdfb4bb5fa1464aaae0b13f9cc05b6a5e7d87f5",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [
+        "references/extraction-schema.md"
+      ],
+      "missing_links": [],
+      "git_blob": "285e9560c44d6fa618958fe0fea01b50a4f392be",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    },
+    {
+      "folder": "skill-6adb5886a9308191a9c7b62600041520",
+      "name": "conversation-knowledge",
+      "files": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/extract-contract.md",
+        "references/storage-contract-v2.md",
+        "assets/icon.svg",
+        "tests/test_bundle.py",
+        "scripts/bundle.py"
+      ],
+      "sha256": "908957a0d5ead26221fe55fb0840ba1aff544ab2c2600255a2f3fab12d0314e1",
+      "cache_candidates": [],
+      "exact_cache_matches": [],
+      "relative_links": [],
+      "missing_links": [],
+      "git_blob": "32fb162a767a57722cd74ff621554aa95ca4b7c9",
+      "superpowers_historical_exact_paths": [],
+      "cache_similarity": [],
+      "evidence": [],
+      "status": "punnaraj-context-history-incomplete",
+      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "absent_literal_support_paths": [],
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    }
+  ]
+}
