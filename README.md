@@ -11,6 +11,8 @@ The repository treats vendor skill packs as **source material**, not as the fina
 3. [sources/byteplus/README.md](sources/byteplus/README.md) — first indexed source corpus: BytePlus `arkcli-*` skills.
 4. [registry/byteplus-arkcli.json](registry/byteplus-arkcli.json) — machine-readable source registry and integrity hashes.
 
+5. [Superpowers provenance and recovery](sources/superpowers/README.md) — pinned upstream, restorable Git history, and per-skill relationship records.
+
 ## Repository model
 
 ```text

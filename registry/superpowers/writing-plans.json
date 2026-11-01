@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-11-01T11:04:01Z",
+  "local": {
+    "repository": "punnaraj-online/writing-plans",
+    "repository_id": "1348985302",
+    "inspected_commit": "ac0f7bdd439901d5e2a426c3d53dbb685947a0a2",
+    "skill_path": ".",
+    "entrypoint_present": true
+  },
+  "upstream": {
+    "repository": "obra/superpowers",
+    "repository_id": "1073224795",
+    "url": "https://github.com/obra/superpowers",
+    "tag": "v7.0.1",
+    "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "path": "skills/writing-plans",
+    "immutable_url": "https://github.com/obra/superpowers/tree/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/writing-plans"
+  },
+  "lineage": {
+    "historical_base_commit": null,
+    "historical_base_status": "UNKNOWN",
+    "relationship": "SUPERPOWERS_FAMILY_REFERENCE",
+    "note": "Comparison against a release is not proof of historical derivation; identical blobs alone do not establish origin."
+  },
+  "comparison": {
+    "reference_tag": "v7.0.1",
+    "reference_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "upstream_blob": "4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00",
+        "upstream_mode": "100644",
+        "local_blob": "c4e582ff80e37f3651df59e974156da965d970f3",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      }
+    ],
+    "status": "REVIEW_REQUIRED"
+  },
+  "maintenance": {
+    "mode": "reference_only_no_behavior_changes",
+    "automatic_overwrite": false,
+    "decision": "RECORD_ONLY",
+    "next_step": "Compare old baseline, maintained copy and proposed upstream; accept intentionally"
+  },
+  "registry_url": "https://github.com/punnaraj-online/skills/blob/main/registry/superpowers/writing-plans.json",
+  "archive": {
+    "url": "https://chatgpt.com/library?file_id=libfile_335e8c1ce43c8191801af61ba1ae5aa6&account_id=6e695ab4-ac22-49dc-ba10-68d8f8ad59bc",
+    "sha256": "2e5f1018cebaec62687b514e6221795f91b7d68bc060815be3ff02f88166e98c",
+    "filename": "superpowers-v7.0.1-heads-tags.bundle"
+  },
+  "license": {
+    "upstream_spdx": "MIT",
+    "copyright": "Copyright (c) 2025 Jesse Vincent",
+    "immutable_url": "https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/LICENSE",
+    "note": "Retain upstream copyright and license when copying source; this record does not relicense local customizations."
+  }
+}

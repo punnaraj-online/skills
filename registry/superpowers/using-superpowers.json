@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-11-01T11:04:01Z",
+  "local": {
+    "repository": "punnaraj-online/using-superpowers",
+    "repository_id": "1348987168",
+    "inspected_commit": "8605bc27653c018b8d0f54311e2a1ce9e2d996e4",
+    "skill_path": ".",
+    "entrypoint_present": true
+  },
+  "upstream": {
+    "repository": "obra/superpowers",
+    "repository_id": "1073224795",
+    "url": "https://github.com/obra/superpowers",
+    "tag": "v7.0.1",
+    "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "path": "skills/using-superpowers",
+    "immutable_url": "https://github.com/obra/superpowers/tree/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/using-superpowers"
+  },
+  "lineage": {
+    "historical_base_commit": null,
+    "historical_base_status": "UNKNOWN",
+    "relationship": "SUPERPOWERS_FAMILY_REFERENCE",
+    "note": "Comparison against a release is not proof of historical derivation; identical blobs alone do not establish origin."
+  },
+  "comparison": {
+    "reference_tag": "v7.0.1",
+    "reference_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "upstream_blob": "069d578445805a28b8dacbf70cdf045e1673def0",
+        "upstream_mode": "100644",
+        "local_blob": "0d02349051cd7b47772cde7c4a80c38b409e214e",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      },
+      {
+        "path": "references/antigravity-tools.md",
+        "upstream_blob": "2e1eac90534af6e1f27df4e18410be8a7b442448",
+        "upstream_mode": "100644",
+        "local_blob": "67c60a65c6d1d85e3ea4bdf6e13efdc5178bf3e0",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      },
+      {
+        "path": "references/claude-code-tools.md",
+        "upstream_blob": "550b8e456db58b549bfc2bfc6388dcf01b020a14",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/codex-tools.md",
+        "upstream_blob": "e4488fb224bb0fa0a33e9ac7dc961174e9f0c150",
+        "upstream_mode": "100644",
+        "local_blob": "98233b56aab540b0b438c77fc3f66f2edf577404",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      },
+      {
+        "path": "references/gemini-tools.md",
+        "upstream_blob": "b01b65238a50981aeed22ae52ee20f8b55d16b42",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/hermes-tools.md",
+        "upstream_blob": "0f1fa57bc1b495462e75c6ce11e798245a34987e",
+        "upstream_mode": "100644",
+        "local_blob": "d0bb48f06c67aca7bee0bf4baadfcc759b7bb53d",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      },
+      {
+        "path": "references/muse-tools.md",
+        "upstream_blob": "a87d6d83878518ba4f748be8dcd1ac9aad4b99e5",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/pi-tools.md",
+        "upstream_blob": "0c1f21713a45255ece4144fd2fee353e4ed4f90e",
+        "upstream_mode": "100644",
+        "local_blob": "e5d3017306a1ff489dce436c1501cf02353c9f32",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      }
+    ],
+    "status": "REVIEW_REQUIRED"
+  },
+  "maintenance": {
+    "mode": "reference_only_no_behavior_changes",
+    "automatic_overwrite": false,
+    "decision": "RECORD_ONLY",
+    "next_step": "Compare old baseline, maintained copy and proposed upstream; accept intentionally"
+  },
+  "registry_url": "https://github.com/punnaraj-online/skills/blob/main/registry/superpowers/using-superpowers.json",
+  "archive": {
+    "url": "https://chatgpt.com/library?file_id=libfile_335e8c1ce43c8191801af61ba1ae5aa6&account_id=6e695ab4-ac22-49dc-ba10-68d8f8ad59bc",
+    "sha256": "2e5f1018cebaec62687b514e6221795f91b7d68bc060815be3ff02f88166e98c",
+    "filename": "superpowers-v7.0.1-heads-tags.bundle"
+  },
+  "license": {
+    "upstream_spdx": "MIT",
+    "copyright": "Copyright (c) 2025 Jesse Vincent",
+    "immutable_url": "https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/LICENSE",
+    "note": "Retain upstream copyright and license when copying source; this record does not relicense local customizations."
+  }
+}

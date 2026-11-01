@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-11-01T11:04:01Z",
+  "local": {
+    "repository": "punnaraj-online/test-driven-development",
+    "repository_id": "1348988228",
+    "inspected_commit": "3f925116b1da12d94ffdc3889df1168771f3c826",
+    "skill_path": ".",
+    "entrypoint_present": true
+  },
+  "upstream": {
+    "repository": "obra/superpowers",
+    "repository_id": "1073224795",
+    "url": "https://github.com/obra/superpowers",
+    "tag": "v7.0.1",
+    "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "path": "skills/test-driven-development",
+    "immutable_url": "https://github.com/obra/superpowers/tree/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/test-driven-development"
+  },
+  "lineage": {
+    "historical_base_commit": null,
+    "historical_base_status": "UNKNOWN",
+    "relationship": "SUPERPOWERS_FAMILY_REFERENCE",
+    "note": "Comparison against a release is not proof of historical derivation; identical blobs alone do not establish origin."
+  },
+  "comparison": {
+    "reference_tag": "v7.0.1",
+    "reference_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "upstream_blob": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+        "upstream_mode": "100644",
+        "local_blob": "5fe701cc81592cd1996c114a17032f14cf2db77a",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      },
+      {
+        "path": "writing-good-tests.md",
+        "upstream_blob": "d3c4482fd30b4f9084bb61545fe73939a7502c28",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      }
+    ],
+    "status": "REVIEW_REQUIRED"
+  },
+  "maintenance": {
+    "mode": "reference_only_no_behavior_changes",
+    "automatic_overwrite": false,
+    "decision": "RECORD_ONLY",
+    "next_step": "Compare old baseline, maintained copy and proposed upstream; accept intentionally"
+  },
+  "registry_url": "https://github.com/punnaraj-online/skills/blob/main/registry/superpowers/test-driven-development.json",
+  "archive": {
+    "url": "https://chatgpt.com/library?file_id=libfile_335e8c1ce43c8191801af61ba1ae5aa6&account_id=6e695ab4-ac22-49dc-ba10-68d8f8ad59bc",
+    "sha256": "2e5f1018cebaec62687b514e6221795f91b7d68bc060815be3ff02f88166e98c",
+    "filename": "superpowers-v7.0.1-heads-tags.bundle"
+  },
+  "license": {
+    "upstream_spdx": "MIT",
+    "copyright": "Copyright (c) 2025 Jesse Vincent",
+    "immutable_url": "https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/LICENSE",
+    "note": "Retain upstream copyright and license when copying source; this record does not relicense local customizations."
+  }
+}

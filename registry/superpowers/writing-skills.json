@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-11-01T11:04:01Z",
+  "local": {
+    "repository": "punnaraj-online/writing-skills",
+    "repository_id": "1348638856",
+    "inspected_commit": "6e4056c8ea12e557ae0cd25555ee24e7be05d2ee",
+    "skill_path": ".",
+    "entrypoint_present": false
+  },
+  "upstream": {
+    "repository": "obra/superpowers",
+    "repository_id": "1073224795",
+    "url": "https://github.com/obra/superpowers",
+    "tag": "v7.0.1",
+    "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "path": "skills/writing-skills",
+    "immutable_url": "https://github.com/obra/superpowers/tree/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/writing-skills"
+  },
+  "lineage": {
+    "historical_base_commit": null,
+    "historical_base_status": "UNKNOWN",
+    "relationship": "SUPERPOWERS_FAMILY_REFERENCE",
+    "note": "Comparison against a release is not proof of historical derivation; identical blobs alone do not establish origin."
+  },
+  "comparison": {
+    "reference_tag": "v7.0.1",
+    "reference_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "files": [
+      {
+        "path": "SKILL.md",
+        "upstream_blob": "09d76b79dd4080fe4dcc9bfb3c54d05dbff8a563",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/CLAUDE_MD_TESTING.md",
+        "upstream_blob": "47881fc85bd6c01b32b84d52ed9a0c73c8d6a089",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/anthropic-best-practices.md",
+        "upstream_blob": "15ea9eae223d9081b602618849791c07a7758f3d",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/bulletproofing.md",
+        "upstream_blob": "38e26fb39d6e7f21ad82f82d98800c1317ff741e",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/discovery.md",
+        "upstream_blob": "fc3009d178f1de3f85de3b5625fa131c7f0bf616",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/flowcharts.md",
+        "upstream_blob": "63f9bfae675585652e7c0052392c170e2f00c0a1",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/graphviz-conventions.dot",
+        "upstream_blob": "3509e2f028cacaa8118cbc8c80025efb089ec28e",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/persuasion-principles.md",
+        "upstream_blob": "9756416a59600b70ecca4044e0919ee7d4a37b21",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "references/testing-skills-with-subagents.md",
+        "upstream_blob": "e5bf682cb4099b220d3a2fa65d170f3b9e62af21",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "render-graphs.js",
+        "upstream_blob": "59e74b54e8538ff0a358d05c770479b3eb8484aa",
+        "upstream_mode": "100755",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      }
+    ],
+    "status": "MISSING_ENTRYPOINT"
+  },
+  "maintenance": {
+    "mode": "reference_only_no_behavior_changes",
+    "automatic_overwrite": false,
+    "decision": "RECORD_ONLY",
+    "next_step": "Recover entrypoint/provenance before adoption"
+  },
+  "registry_url": "https://github.com/punnaraj-online/skills/blob/main/registry/superpowers/writing-skills.json",
+  "archive": {
+    "url": "https://chatgpt.com/library?file_id=libfile_335e8c1ce43c8191801af61ba1ae5aa6&account_id=6e695ab4-ac22-49dc-ba10-68d8f8ad59bc",
+    "sha256": "2e5f1018cebaec62687b514e6221795f91b7d68bc060815be3ff02f88166e98c",
+    "filename": "superpowers-v7.0.1-heads-tags.bundle"
+  },
+  "license": {
+    "upstream_spdx": "MIT",
+    "copyright": "Copyright (c) 2025 Jesse Vincent",
+    "immutable_url": "https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/LICENSE",
+    "note": "Retain upstream copyright and license when copying source; this record does not relicense local customizations."
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "recorded_at_utc": "2026-11-01T11:04:01Z",
+  "local": {
+    "repository": "punnaraj-online/systematic-debugging",
+    "repository_id": "1348988756",
+    "inspected_commit": "a89c213cc75a36de9649d22c77717bb8a34b757d",
+    "skill_path": ".",
+    "entrypoint_present": true
+  },
+  "upstream": {
+    "repository": "obra/superpowers",
+    "repository_id": "1073224795",
+    "url": "https://github.com/obra/superpowers",
+    "tag": "v7.0.1",
+    "commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "path": "skills/systematic-debugging",
+    "immutable_url": "https://github.com/obra/superpowers/tree/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/systematic-debugging"
+  },
+  "lineage": {
+    "historical_base_commit": null,
+    "historical_base_status": "UNKNOWN",
+    "relationship": "SUPERPOWERS_FAMILY_REFERENCE",
+    "note": "Comparison against a release is not proof of historical derivation; identical blobs alone do not establish origin."
+  },
+  "comparison": {
+    "reference_tag": "v7.0.1",
+    "reference_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
+    "files": [
+      {
+        "path": "CREATION-LOG.md",
+        "upstream_blob": "9aa03092809feaf93c9bfa985252f6f1c9624692",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "SKILL.md",
+        "upstream_blob": "62fc752aaef59a8bbed5d305f4cadc60f8ae07ed",
+        "upstream_mode": "100644",
+        "local_blob": "f744fbd12a394dfdc2434a4a81ed4e92d3afb1cf",
+        "local_mode": "100644",
+        "status": "DIFFERENT"
+      },
+      {
+        "path": "condition-based-waiting-example.ts",
+        "upstream_blob": "703a06b653160d060bbf46ab5c6e0cd7446bd592",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "condition-based-waiting.md",
+        "upstream_blob": "70994f777c586f7d4c43033aac34c7cf0da6688b",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "defense-in-depth.md",
+        "upstream_blob": "e2483354dc2b62478a2624e34ca18bc0efe887b2",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "find-polluter.sh",
+        "upstream_blob": "985f5d08ccf8a3f2d40739cfcaf4413bb24bf1cb",
+        "upstream_mode": "100755",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "root-cause-tracing.md",
+        "upstream_blob": "0e72e8f9566b7ef85e814633d1feacad9d0c5868",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "test-academic.md",
+        "upstream_blob": "23a6ed7a2044e0c44d74c3101406140f4851aa41",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "test-pressure-1.md",
+        "upstream_blob": "8d13b467e4a98abfffd12161cbc3c418021d6023",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "test-pressure-2.md",
+        "upstream_blob": "2d2315ec8a24ca872bc80d2f4056468ba051462a",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      },
+      {
+        "path": "test-pressure-3.md",
+        "upstream_blob": "89734b86fdc756488df315d53e5c3ac2d3752cd8",
+        "upstream_mode": "100644",
+        "local_blob": null,
+        "local_mode": null,
+        "status": "MISSING"
+      }
+    ],
+    "status": "REVIEW_REQUIRED"
+  },
+  "maintenance": {
+    "mode": "reference_only_no_behavior_changes",
+    "automatic_overwrite": false,
+    "decision": "RECORD_ONLY",
+    "next_step": "Compare old baseline, maintained copy and proposed upstream; accept intentionally"
+  },
+  "registry_url": "https://github.com/punnaraj-online/skills/blob/main/registry/superpowers/systematic-debugging.json",
+  "archive": {
+    "url": "https://chatgpt.com/library?file_id=libfile_335e8c1ce43c8191801af61ba1ae5aa6&account_id=6e695ab4-ac22-49dc-ba10-68d8f8ad59bc",
+    "sha256": "2e5f1018cebaec62687b514e6221795f91b7d68bc060815be3ff02f88166e98c",
+    "filename": "superpowers-v7.0.1-heads-tags.bundle"
+  },
+  "license": {
+    "upstream_spdx": "MIT",
+    "copyright": "Copyright (c) 2025 Jesse Vincent",
+    "immutable_url": "https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/LICENSE",
+    "note": "Retain upstream copyright and license when copying source; this record does not relicense local customizations."
+  }
+}
