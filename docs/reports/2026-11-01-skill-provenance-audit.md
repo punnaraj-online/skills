@@ -13,18 +13,19 @@ Exact means identical SKILL.md bytes, not whole package, import date, authorship
 | exact-upstream-history | 19 |
 | family-known-version-unresolved | 30 |
 | provider-family-candidate | 10 |
-| punnaraj-context-history-incomplete | 32 |
-| source-unresolved | 18 |
+| owner-attested-original-history-incomplete | 4 |
+| punnaraj-context-history-incomplete | 30 |
+| source-unresolved | 16 |
 
 136 packages represent 111 names; 25 entries are additional copies of existing names. Do not delete duplicates before comparing support files.
 
 ## Priority gaps
 
-- operating-evidence-gates: missing references/protocol.md and scripts/validate-decision.mjs; custom PUNNARAJ-A2X history remains incomplete.
-- secure-bootstrap-package (both copies): missing package-contract/cloudflare references, package scripts and bootstrap template. Original source unresolved.
-- distill-conversations: author metadata says Punnaraj; bundle script, artifact contract and bundle template absent. It is not valid to classify every non-RAOS skill as external.
-- raos-agent and raos-powers: older copies include support resources absent in later copies; recovery candidates exist locally.
-- arkcli: 21 packages / 20 names, missing linked references; registry indexes 24 names. arkcli-connect, arkcli-doctor, arkcli-infer-endpoint and arkcli-plans are absent. Registry hashes do not equal installed SKILL.md hashes; registry hashing scope is not documented here, so this does not prove corruption.
+- operating-evidence-gates: owner confirms this is a Punnaraj-original, unfinished project intentionally paused because the gates obstructed continuity. references/protocol.md and scripts/validate-decision.mjs remain absent; exact historical baseline is unknown.
+- secure-bootstrap-package (both copies): owner confirms this was created with an assistant before the RAOS skill set, possibly as the first skill, and was rarely used. Its exact creation date, original commit and support files remain unknown; package-contract/cloudflare references, package scripts and bootstrap template are absent.
+- distill-conversations: owner confirms this is Punnaraj-original, but its source history was not preserved well. The bundle script, artifact contract and bundle template are absent.
+- raos-agent and raos-powers: owner confirms that multiple versions and source sets accumulated. Older copies include support resources absent in later copies; consolidation, packaging and continued development are the accepted direction, while the canonical package is still undecided.
+- arkcli: owner confirms the family was imported from a cache-visible skill set during an experiment with a Chinese model/service, possibly Shell, and was never used operationally. There are 21 packages / 20 names with missing linked references; the registry indexes 24 names. arkcli-connect, arkcli-doctor, arkcli-infer-endpoint and arkcli-plans are absent. Exact provider, cache version and import date remain unresolved.
 - mcp-project-review: bundled workflow-origin.md explicitly says secondary reconstruction; original Computer History event file was not inspected. browser-extension-setup, github-cli-access-check and obsidian-vault-setup also distinguish summaries from original event evidence.
 - Superpowers exact historical matches can be restored at file level; unmatched derivatives still need their actual baseline. Newly selected v7.0.1 is a comparison baseline, not the original import version.
 
@@ -41,12 +42,21 @@ Exact means identical SKILL.md bytes, not whole package, import date, authorship
 - `mcp-ui-development`
 - `pc-ram-analyzer`
 - `sample-agent-tools`
-- `secure-bootstrap-package`
 - `sentry-daily`
 - `system-connector`
 - `workspace-memory`
 - `zero-desktop-commander`
 - `zero-mcp`
+
+## Owner testimony added 2026-11-02
+
+These statements are preserved as owner testimony, not converted into file-derived facts. They resolve project identity and intent while leaving chronology and exact artifacts explicitly unknown.
+
+- `secure-bootstrap-package`: Punnaraj-original, predates RAOS, old and rarely used; possibly the first skill.
+- `operating-evidence-gates`: Punnaraj-original unfinished project; intentionally paused because gates obstructed work continuity.
+- `distill-conversations`: Punnaraj-original; weakly preserved source/history.
+- `arkcli-*`: imported from a cache skill set during a Chinese-model/service experiment, possibly Shell; never used operationally.
+- `raos-*`: multiple versions and source sets; consolidation and packaging accepted as the future direction.
 
 ## Inventory
 
@@ -90,7 +100,7 @@ Exact means identical SKILL.md bytes, not whole package, import date, authorship
 | debugging-discipline | skill-6ac1b0634670819196f6a0d47d31d52d | exact-current-cache | 0 |
 | dispatching-parallel-agents | skill-6a800be87ec481918f52b3202964f18b | exact-upstream-history | 0 |
 | dispatching-parallel-agents | skill-6a93e058638c81918e8d9fe0d384715b | family-known-version-unresolved | 0 |
-| distill-conversations | skill-6a93e064d08c81919d3e46c4175d08d2 | punnaraj-context-history-incomplete | 3 |
+| distill-conversations | skill-6a93e064d08c81919d3e46c4175d08d2 | owner-attested-original-history-incomplete | 3 |
 | error-handling-as-design | skill-6ac1b06346d481918a75c6f5ec970311 | exact-current-cache | 0 |
 | executing-plans | skill-6a93e0748c4c819180e8d59c0fe91060 | exact-upstream-history | 0 |
 | executive-onedrive-architect | skill-6aaabc3dfb348191a827d160adbe66ff | source-unresolved | 0 |
@@ -118,7 +128,7 @@ Exact means identical SKILL.md bytes, not whole package, import date, authorship
 | observability-by-default | skill-6ac1b06347e481918fc714e2fdc5a359 | exact-current-cache | 0 |
 | obsidian-vault-setup | skill-6ad4ae5e636c8191b26847a638ad5400 | punnaraj-context-history-incomplete | 0 |
 | openai-docs | skill-6a800bbab640819185de5d83811934f7 | provider-family-candidate | 0 |
-| operating-evidence-gates | skill-6a93e09a472881918425dc4539d962bc | punnaraj-context-history-incomplete | 2 |
+| operating-evidence-gates | skill-6a93e09a472881918425dc4539d962bc | owner-attested-original-history-incomplete | 2 |
 | pc-ram-analyzer | skill-6aaabc890df88191bd6a3413dc01fae1 | source-unresolved | 0 |
 | performance-and-scaling | skill-6ac1b0634840819192925b0ad12aa7f3 | exact-current-cache | 0 |
 | plugin-creator | skill-6a800bc3d59c81919cd4f04e4caeed77 | provider-family-candidate | 1 |
@@ -153,8 +163,8 @@ Exact means identical SKILL.md bytes, not whole package, import date, authorship
 | review-agent | skill-6a91ba88107c8191a09cc93119b4d488 | exact-current-cache | 0 |
 | review-agent | skill-6a93e0ed7aa4819194363ba66e9ddb8a | exact-current-cache | 0 |
 | sample-agent-tools | skill-6aaabca4cfb88191a12afc4d8c6a71c7 | source-unresolved | 0 |
-| secure-bootstrap-package | skill-6a91ba9b7bdc81918c510886f62bba71 | source-unresolved | 6 |
-| secure-bootstrap-package | skill-6a93e0fa39d081919c8edf467635b6ce | source-unresolved | 6 |
+| secure-bootstrap-package | skill-6a91ba9b7bdc81918c510886f62bba71 | owner-attested-original-history-incomplete | 6 |
+| secure-bootstrap-package | skill-6a93e0fa39d081919c8edf467635b6ce | owner-attested-original-history-incomplete | 6 |
 | security-discipline | skill-6ac1b06348e88191aa3c305318751770 | exact-current-cache | 0 |
 | sentry-daily | skill-6aaabca3110c8191b3b5f1d1caf8ea0b | source-unresolved | 0 |
 | shared-understanding-gateway | skill-6acff25c23148191b35b961bb5f93245 | punnaraj-context-history-incomplete | 2 |

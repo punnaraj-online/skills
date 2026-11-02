@@ -349,7 +349,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c5764e08191bba52e67e197523a",
@@ -371,7 +372,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c579c508191a38468acc388cdbb",
@@ -393,7 +395,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c57f24c8191aaf88038d2887d05",
@@ -415,7 +418,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c5814808191960aadab5dd9f89a",
@@ -439,7 +443,8 @@
       "absent_literal_support_paths": [
         "references/data-layers.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c581fb481918eded29f38f6bc7a",
@@ -461,7 +466,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c5831f4819192f95ee8323f6f3c",
@@ -483,7 +489,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c585ba881919d65ff73032c88b8",
@@ -505,7 +512,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a800c58f9bc8191b1e3a3828128093f",
@@ -527,7 +535,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a86e5e25a90819184c9247a3ff37c51",
@@ -551,7 +560,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a913c8faf6481919d4baa0ca1912326",
@@ -610,7 +620,8 @@
         "references/session-files.md",
         "references/skills.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a919311acb481919fb4ef0b60e39f0b",
@@ -652,7 +663,8 @@
         "references/arkcli-pricing-models.md",
         "references/arkcli-pricing-plans.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a91ba39db20819199e7a2468d840192",
@@ -761,8 +773,8 @@
       "superpowers_historical_exact_paths": [],
       "cache_similarity": [],
       "evidence": [],
-      "status": "source-unresolved",
-      "source": "No verified original repository/version in inspected evidence",
+      "status": "owner-attested-original-history-incomplete",
+      "source": "Punnaraj-original by owner attestation on 2026-11-02; exact source files, creation commit and chronology remain incomplete.",
       "absent_literal_support_paths": [
         "assets/bootstrap-template/",
         "references/cloudflare.md",
@@ -940,7 +952,8 @@
         "references/data-layers.md",
         "references/output-schemas.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93de7cdd1481918f689b14eb2d0d6d",
@@ -962,7 +975,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93de8804248191883130cc47a16f9d",
@@ -984,7 +998,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93de9361f48191a6f8b1502bc9eb10",
@@ -1006,7 +1021,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93de9d88288191a4c074ee709c5086",
@@ -1028,7 +1044,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93deb613708191b4de6d53c6b0889c",
@@ -1050,7 +1067,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93dec821a081918ca3df14b343a14c",
@@ -1072,7 +1090,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93ded26b108191acd2a574466ddfac",
@@ -1094,7 +1113,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93dedc0f2881919dd63bee2ee71139",
@@ -1116,7 +1136,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93dee777bc81918fbfc561cf35b834",
@@ -1138,7 +1159,8 @@
       "status": "punnaraj-context-history-incomplete",
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93df34f1fc8191a6c1512147d42010",
@@ -1176,7 +1198,8 @@
         "references/arkcli-api.md",
         "references/evals.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93df42020881918aef45a23711696c",
@@ -1225,7 +1248,8 @@
         "references/identity-resolution.md",
         "references/realname-gate.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93df5014588191846e5089a36eaf7c",
@@ -1262,7 +1286,8 @@
       "absent_literal_support_paths": [
         "references/arkcli-billing-list.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93df5d643c8191ba49501b2264f81b",
@@ -1317,7 +1342,8 @@
         "references/text-format.md",
         "references/tools.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93df68bc648191ae7dfc9629ce19ed",
@@ -1358,7 +1384,8 @@
         "references/arkcli-config-profile.md",
         "references/evals.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93df7e782081919de713b00ebec79e",
@@ -1424,7 +1451,8 @@
         "references/arkcli-custommodel-upload.md",
         "references/evals.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93df899edc8191ba12e72d8b3b4e87",
@@ -1464,7 +1492,8 @@
         "references/arkcli-deploy.md",
         "references/profile-defaults.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93df9e6a688191a0e125120a6df3d7",
@@ -1510,7 +1539,8 @@
         "references/image-stream.md",
         "references/profile-defaults.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93dfa9bb648191a7d44a729e672036",
@@ -1554,7 +1584,8 @@
         "references/arkcli-helper.md",
         "references/evals.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93dfb4b59081919d7a941401e5ec8e",
@@ -1593,7 +1624,8 @@
       "absent_literal_support_paths": [
         "references/arkcli-iam-userid.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93dfce07608191bb850378d2a36f2e",
@@ -1648,7 +1680,8 @@
         "references/arkcli-models-scenario-table.md",
         "references/arkcli-models-search.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93dfdac5548191b2c4c7bd7c18848a",
@@ -1692,7 +1725,8 @@
         "references/evals.md",
         "references/realname-gate.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93dff3e820819190c28e7b6ea8690f",
@@ -1734,7 +1768,8 @@
         "references/arkcli-pricing-models.md",
         "references/arkcli-pricing-plans.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93dfff79dc819195ed0a94a1c4808b",
@@ -1778,7 +1813,8 @@
         "references/arkcli-profile-set-default.md",
         "references/evals.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93e00b9be08191b815bbdc836603b5",
@@ -1813,7 +1849,8 @@
       "source": "BytePlus arkcli-bp; registry/byteplus-arkcli.json refers to Dropbox /skills/.arkcli-managed-skills.json",
       "registry_hash_matches_entrypoint": false,
       "absent_literal_support_paths": [],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93e0189bbc8191ab03879e784ebf2a",
@@ -1862,7 +1899,8 @@
         "references/troubleshooting.md",
         "references/update.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93e025614c8191b54ced828eeea697",
@@ -1915,7 +1953,8 @@
         "references/list.md",
         "references/manage.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93e03305b481919e211fcd0248fc12",
@@ -1961,7 +2000,8 @@
         "references/evals.md",
         "references/sub-skills.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93e04035288191a609414fa69a8c98",
@@ -2017,7 +2057,8 @@
         "references/arkcli-usage-seats.md",
         "references/arkcli-usage-stats.md"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Imported from a cache-visible skill set during an experiment with a Chinese model/service (possibly Shell); not used operationally. Exact provider/version unresolved."
     },
     {
       "folder": "skill-6a93e04c71e0819193e324ad55d6def2",
@@ -2100,8 +2141,8 @@
       "superpowers_historical_exact_paths": [],
       "cache_similarity": [],
       "evidence": [],
-      "status": "punnaraj-context-history-incomplete",
-      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "status": "owner-attested-original-history-incomplete",
+      "source": "Punnaraj-original by owner attestation on 2026-11-02; exact source files, creation commit and chronology remain incomplete.",
       "absent_literal_support_paths": [
         "assets/bundle-template/",
         "references/artifact-contract.md",
@@ -2233,13 +2274,14 @@
       "superpowers_historical_exact_paths": [],
       "cache_similarity": [],
       "evidence": [],
-      "status": "punnaraj-context-history-incomplete",
-      "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
+      "status": "owner-attested-original-history-incomplete",
+      "source": "Punnaraj-original by owner attestation on 2026-11-02; exact source files, creation commit and chronology remain incomplete.",
       "absent_literal_support_paths": [
         "references/protocol.md",
         "scripts/validate-decision.mjs"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "lifecycle_state": "paused"
     },
     {
       "folder": "skill-6a93e0a4f8c08191a9696a722f6bc8fb",
@@ -2301,7 +2343,8 @@
         "references/raos.md",
         "scripts/validate-run-record.mjs"
       ],
-      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+      "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies.",
+      "owner_context": "Multiple versions and source sets accumulated; consolidation and packaging are an accepted future direction."
     },
     {
       "folder": "skill-6a93e0da13348191a85e46bbb2c1a0a6",
@@ -2380,8 +2423,8 @@
       "superpowers_historical_exact_paths": [],
       "cache_similarity": [],
       "evidence": [],
-      "status": "source-unresolved",
-      "source": "No verified original repository/version in inspected evidence",
+      "status": "owner-attested-original-history-incomplete",
+      "source": "Punnaraj-original by owner attestation on 2026-11-02; exact source files, creation commit and chronology remain incomplete.",
       "absent_literal_support_paths": [
         "assets/bootstrap-template/",
         "references/cloudflare.md",
@@ -4338,6 +4381,51 @@
       "source": "User attribution / Punnaraj-specific content or bundled historical references; not proof of entirely original authorship",
       "absent_literal_support_paths": [],
       "support_path_caveat": "Static candidates only: may include generated output, examples, or external paths; not all are runtime dependencies."
+    }
+  ],
+  "owner_attestations": [
+    {
+      "observed_date": "2026-11-02",
+      "source_type": "owner-recreator statement in ChatGPT conversation",
+      "source_person": "Wisut Punnaraj",
+      "statements": [
+        {
+          "skill": "secure-bootstrap-package",
+          "claim": "Punnaraj-original skill created with the assistant before the RAOS skill set; possibly the first skill; old and rarely used.",
+          "evidence_class": "owner_attestation",
+          "remaining_unknowns": [
+            "exact creation date",
+            "original files and commit",
+            "which assistant/model/account authored the first version"
+          ]
+        },
+        {
+          "skill": "operating-evidence-gates",
+          "claim": "Punnaraj project left unfinished and intentionally paused because the gates were perceived as obstructing continuity of work.",
+          "evidence_class": "owner_attestation",
+          "lifecycle_state": "paused"
+        },
+        {
+          "skill": "distill-conversations",
+          "claim": "Punnaraj-original skill whose source and history were not preserved well.",
+          "evidence_class": "owner_attestation"
+        },
+        {
+          "skill_family": "arkcli-*",
+          "claim": "Imported from a cache-visible skill set while experimenting with a Chinese model/service, probably Shell; never used operationally.",
+          "evidence_class": "owner_attestation",
+          "remaining_unknowns": [
+            "exact provider/product meant by Shell",
+            "cache version and import date"
+          ]
+        },
+        {
+          "skill_family": "raos-*",
+          "claim": "Multiple versions and source sets accumulated; owner accepts consolidating, packaging and continuing development.",
+          "evidence_class": "owner_attestation",
+          "decision_state": "direction accepted; packaging scope not yet defined"
+        }
+      ]
     }
   ]
 }
